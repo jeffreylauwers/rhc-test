@@ -6720,59 +6720,59 @@
         "action-1-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.dark.donkerblauw.700}"
+            "$value": "{basis.color.accent-1-inverse.bg-document}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.dark.zwart}"
+            "$value": "{basis.color.accent-1-inverse.bg-subtle}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.dark.donkerblauw.600}"
+            "$value": "{basis.color.accent-1-inverse.bg-default}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.dark.donkerblauw.500}"
+            "$value": "{basis.color.accent-1-inverse.bg-hover}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.dark.donkerblauw.500}"
+            "$value": "{basis.color.accent-1-inverse.bg-active}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.dark.donkerblauw.500}"
+            "$value": "{basis.color.accent-1-inverse.border-subtle}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.dark.wit}"
+            "$value": "{basis.color.accent-1-inverse.border-default}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.dark.wit}"
+            "$value": "{basis.color.accent-1-inverse.border-hover}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.dark.wit}"
+            "$value": "{basis.color.accent-1-inverse.border-active}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.dark.wit}"
+            "$value": "{basis.color.accent-1-inverse.color-default}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.dark.wit}"
+            "$value": "{basis.color.accent-1-inverse.color-hover}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.dark.wit}"
+            "$value": "{basis.color.accent-1-inverse.color-active}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.dark.donkerblauw.100}"
+            "$value": "{basis.color.accent-1-inverse.color-subtle}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.dark.wit}"
+            "$value": "{basis.color.accent-1-inverse.color-document}"
           }
         },
         "action-2-inverse": {
