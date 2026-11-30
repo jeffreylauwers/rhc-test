@@ -5499,7 +5499,7 @@
       }
     }
   },
-  "presets/viewport/large": {
+  "presets/viewport/large/common/basis": {
     "basis": {
       "text": {
         "font-size": {
@@ -5721,7 +5721,7 @@
       }
     }
   },
-  "presets/project-type/information-dense": {
+  "presets/project-type/information-dense/common/basis": {
     "basis": {
       "text": {
         "font-size": {
@@ -7972,8 +7972,8 @@
       "components/heading/nl",
       "components/link/nl",
       "components/paragraph/nl",
-      "presets/viewport/large",
-      "presets/project-type/information-dense",
+      "presets/viewport/large/common/basis",
+      "presets/project-type/information-dense/common/basis",
       "presets/color-scheme/dark/common",
       "presets/color-scheme/dark/components/progress-list/todo",
       "presets/theme/groen",
