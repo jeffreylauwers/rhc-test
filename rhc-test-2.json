@@ -1285,6 +1285,20 @@
             }
           }
         },
+        "font-weight": {
+          "thin": {
+            "$type": "fontWeights",
+            "$value": "Thin"
+          },
+          "light": {
+            "$type": "fontWeights",
+            "$value": "Light"
+          },
+          "extra-bold": {
+            "$type": "fontWeights",
+            "$value": "ExtraBold"
+          }
+        },
         "line-height": {
           "sm": {
             "$type": "lineHeights",
@@ -1293,6 +1307,31 @@
           "md": {
             "$type": "lineHeights",
             "$value": "150%"
+          }
+        }
+      },
+      "rounded-corner": {
+        "overflow": {
+          "$type": "other",
+          "$value": "hidden",
+          "$description": "[code-only]"
+        },
+        "sm": {
+          "border-radius": {
+            "$type": "dimension",
+            "$value": "{rhc.size.half-lint}"
+          }
+        },
+        "md": {
+          "border-radius": {
+            "$type": "dimension",
+            "$value": "{rhc.size.min.lint}"
+          }
+        },
+        "lg": {
+          "border-radius": {
+            "$type": "dimension",
+            "$value": "{rhc.size.min.2-lint}"
           }
         }
       }
@@ -4165,51 +4204,6 @@
         "min-inline-size": {
           "$type": "dimension",
           "$value": "3rem"
-        }
-      }
-    }
-  },
-  "common/rhc": {
-    "rhc": {
-      "text": {
-        "font-weight": {
-          "thin": {
-            "$type": "fontWeights",
-            "$value": "Thin"
-          },
-          "light": {
-            "$type": "fontWeights",
-            "$value": "Light"
-          },
-          "extra-bold": {
-            "$type": "fontWeights",
-            "$value": "ExtraBold"
-          }
-        }
-      },
-      "rounded-corner": {
-        "overflow": {
-          "$type": "other",
-          "$value": "hidden",
-          "$description": "[code-only]"
-        },
-        "sm": {
-          "border-radius": {
-            "$type": "dimension",
-            "$value": "{rhc.size.half-lint}"
-          }
-        },
-        "md": {
-          "border-radius": {
-            "$type": "dimension",
-            "$value": "{rhc.size.min.lint}"
-          }
-        },
-        "lg": {
-          "border-radius": {
-            "$type": "dimension",
-            "$value": "{rhc.size.min.2-lint}"
-          }
         }
       }
     }
@@ -8175,7 +8169,6 @@
     "tokenSetOrder": [
       "brand",
       "common/basis",
-      "common/rhc",
       "common/vendor",
       "components/button/nl",
       "components/heading/nl",
