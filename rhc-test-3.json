@@ -2,1092 +2,878 @@
   "brand": {
     "rhc": {
       "color": {
-        "light": {
-          "cool-grey": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(98.415% 0.00341 247.86)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(96.826% 0.00685 247.9)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(92.876% 0.01262 255.51)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(86.898% 0.01985 252.89)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(71.067% 0.03511 256.79)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(55.439% 0.04072 257.42)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "oklch(44.553% 0.03745 257.28)"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "oklch(37.17% 0.03916 257.29)"
-            },
-            "800": {
-              "$type": "color",
-              "$value": "oklch(27.95% 0.03685 260.03)"
-            },
-            "900": {
-              "$type": "color",
-              "$value": "oklch(20.768% 0.03982 265.75)"
-            }
-          },
-          "lichtblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(97.054% 0.01097 225.98)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(94.147% 0.02265 229.08)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(91.223% 0.03362 228.33)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(88.38% 0.04367 228.77)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(85.523% 0.05526 229.82)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(80.882% 0.07312 230.01)"
-            }
-          },
-          "violet": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(90.978% 0.03308 342.99)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(82.032% 0.06897 343.04)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(73.02% 0.10691 345.11)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(64.657% 0.14449 346.37)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(57.059% 0.17678 348.88)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(47.91% 0.19619 355.91)"
-            }
-          },
-          "paars": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(90.322% 0.01659 313.61)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(80.331% 0.03366 311.69)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(69.878% 0.0537 311.31)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(59.433% 0.07379 311.43)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(48.725% 0.0951 311.16)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(30.782% 0.12693 308.6)"
-            }
-          },
-          "hemelblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(93.03% 0.02517 236.84)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(86.064% 0.04976 236.19)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(79.159% 0.07586 236.92)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(72.44% 0.09931 237.91)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(66.267% 0.12087 239.6)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(56.621% 0.1475 246.59)"
-            }
-          },
-          "donkerblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(92.214% 0.01939 230.71)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(84.583% 0.03915 228.62)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(76.667% 0.05961 229.57)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(68.848% 0.07861 231.2)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(61.393% 0.09536 232.46)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(49.37% 0.11351 240.39)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "oklch(38.54% 0.0857 238.6)"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "oklch(35.32% 0.0666 242.1)"
-            }
-          },
-          "mintgroen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(96.762% 0.01565 177.09)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(93.832% 0.03166 174.3)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(90.671% 0.04698 174.46)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(87.562% 0.06195 174.17)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(84.568% 0.07554 173.42)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(79.855% 0.0978 171.97)"
-            }
-          },
-          "mosgroen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(93.522% 0.02386 106.85)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(86.906% 0.048 108.67)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(80.213% 0.07319 109.69)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(73.58% 0.09559 109.9)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(67.146% 0.1152 110.87)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(56.062% 0.12413 112.04)"
-            }
-          },
-          "groen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(93.217% 0.02714 134.97)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(86.449% 0.05573 133.62)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(79.53% 0.08581 134.66)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(72.789% 0.11337 134.83)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(66.05% 0.13931 135.66)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(55.24% 0.16526 137.86)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "oklch(42.78% 0.1169 137.2)"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "oklch(38.71% 0.1016 137.1)"
-            }
-          },
-          "donkergroen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(91.82% 0.01004 155.08)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(83.4% 0.02133 156.74)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(74.772% 0.03405 155.14)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(66.075% 0.04465 155.81)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(57.134% 0.05672 154.7)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(41.936% 0.07856 152.03)"
-            }
-          },
-          "bruin": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(93.663% 0.02192 92.512)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(87.1% 0.04183 90.262)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(80.647% 0.06495 91.487)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(73.999% 0.08378 90.368)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(67.529% 0.10169 90.165)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(56.785% 0.11349 86.368)"
-            }
-          },
-          "donkerbruin": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(91.272% 0.00886 26.023)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(82.53% 0.01789 35.341)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(73.385% 0.02847 34.982)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(64.043% 0.0397 32.893)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(54.784% 0.05269 33.378)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(38.627% 0.0777 34.12)"
-            }
-          },
-          "geel": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(98.264% 0.03916 102.41)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(96.474% 0.07444 101.91)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(94.767% 0.10943 102.07)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(93.421% 0.13889 102.52)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(91.982% 0.16222 102.24)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(90.176% 0.18368 101.29)"
-            }
-          },
-          "donkergeel": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(96.925% 0.0348 87.074)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(93.996% 0.06747 86.64)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(91.006% 0.0986 87.683)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(88.343% 0.12671 86.692)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(85.857% 0.14832 84.924)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(82.372% 0.1685 78.997)"
-            }
-          },
-          "oranje": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(94.607% 0.02922 67.463)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(89.031% 0.05798 66.118)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(83.566% 0.08766 65.585)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(78.604% 0.11599 64.327)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(73.791% 0.14021 62.24)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(66.559% 0.16914 52.908)"
-            }
-          },
-          "rood": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(92.432% 0.02892 22.962)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(84.913% 0.05903 22.29)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(77.654% 0.09297 24.341)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(70.838% 0.12823 24.893)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(64.638% 0.161 26.992)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(56.705% 0.20669 29.543)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "#9E1B16"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "#731310"
-            }
-          },
-          "roze": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(96.567% 0.01909 338.71)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(92.954% 0.03952 340.19)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(89.486% 0.05785 340.73)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(86.014% 0.07989 340.69)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(82.767% 0.09974 341.81)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(77.485% 0.13385 342.44)"
-            }
-          },
-          "robijnrood": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(91.407% 0.0378 347.99)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(82.953% 0.07749 350.23)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(74.709% 0.12112 351.28)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(67.241% 0.1616 353.85)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(60.869% 0.19588 356.71)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(53.943% 0.21669 5.2)"
-            }
-          },
-          "lintblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(91.254% 0.01217 247.96)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(82.048% 0.02611 250)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(72.708% 0.04031 252.01)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(63.656% 0.05353 250.5)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(53.819% 0.07031 251.25)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(37.619% 0.09695 253.44)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "oklch(30.37% 0.0676 256.1)"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "oklch(28.03% 0.0577 258)"
-            }
-          },
-          "wit": {
+        "wit": {
+          "$type": "color",
+          "$value": "#FFFFFF"
+        },
+        "cool-gray": {
+          "100": {
             "$type": "color",
-            "$value": "oklch(100% 0 0)"
+            "$value": "#F1F5F9"
           },
-          "zwart": {
+          "200": {
             "$type": "color",
-            "$value": "oklch(0% 0 0)"
+            "$value": "#E2E8F0"
+          },
+          "300": {
+            "$type": "color",
+            "$value": "#CBD5E1"
+          },
+          "400": {
+            "$type": "color",
+            "$value": "#94A3B8"
+          },
+          "500": {
+            "$type": "color",
+            "$value": "#64748B"
+          },
+          "600": {
+            "$type": "color",
+            "$value": "#475569"
+          },
+          "700": {
+            "$type": "color",
+            "$value": "#334155"
+          },
+          "800": {
+            "$type": "color",
+            "$value": "#1E293B"
+          },
+          "900": {
+            "$type": "color",
+            "$value": "#0F172A"
+          },
+          "050": {
+            "$type": "color",
+            "$value": "#F8FAFC"
           }
         },
-        "dark": {
-          "cool-grey": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.00341 247.86)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.00685 247.9)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.01262 255.51)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.01985 252.89)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.03511 256.79)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.04072 257.42)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "oklch(70% 0.03745 257.28)"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "oklch(75% 0.03916 257.29)"
-            },
-            "800": {
-              "$type": "color",
-              "$value": "oklch(80% 0.03685 260.03)"
-            },
-            "900": {
-              "$type": "color",
-              "$value": "oklch(90% 0.03982 265.75)"
-            }
-          },
-          "lichtblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.01097 225.98)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.02265 229.08)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.03362 228.33)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.04367 228.77)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.05526 229.82)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.07312 230.01)"
-            }
-          },
-          "violet": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.03308 342.99)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.06897 343.04)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.10691 345.11)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.14449 346.37)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.17678 348.88)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.19619 355.91)"
-            }
-          },
-          "paars": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.01659 313.61)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.03366 311.69)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.0537 311.31)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.07379 311.43)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.0951 311.16)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.12693 308.6)"
-            }
-          },
-          "hemelblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.02517 236.84)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.04976 236.19)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.07586 236.92)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.09931 237.91)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.12087 239.6)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.1475 246.59)"
-            }
-          },
-          "donkerblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.01939 230.71)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.03915 228.62)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.05961 229.57)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.07861 231.2)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.09536 232.46)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.11351 240.39)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "oklch(70% 0.0857 238.6)"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "oklch(75% 0.0666 242.1)"
-            }
-          },
-          "mintgroen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.01565 177.09)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.03166 174.3)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.04698 174.46)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.06195 174.17)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.07554 173.42)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.0978 171.97)"
-            }
-          },
-          "mosgroen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.02386 106.85)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.048 108.67)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.07319 109.69)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.09559 109.9)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.1152 110.87)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.12413 112.04)"
-            }
-          },
-          "groen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.02714 134.97)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.05573 133.62)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.08581 134.66)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.11337 134.83)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.13931 135.66)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.16526 137.86)"
-            }
-          },
-          "donkergroen": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.01004 155.08)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.02133 156.74)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.03405 155.14)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.04465 155.81)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.05672 154.7)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.07856 152.03)"
-            }
-          },
-          "bruin": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.02192 92.512)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.04183 90.262)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.06495 91.487)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.08378 90.368)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.10169 90.165)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.11349 86.368)"
-            }
-          },
-          "donkerbruin": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.00886 26.023)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.01789 35.341)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.02847 34.982)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.0397 32.893)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.05269 33.378)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.0777 34.12)"
-            }
-          },
-          "geel": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.03916 102.41)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.07444 101.91)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.10943 102.07)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.13889 102.52)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.16222 102.24)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.18368 101.29)"
-            }
-          },
-          "donkergeel": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.0348 87.074)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.06747 86.64)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.0986 87.683)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.12671 86.692)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.14832 84.924)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.1685 78.997)"
-            }
-          },
-          "oranje": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.02922 67.463)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.05798 66.118)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.08766 65.585)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.11599 64.327)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.14021 62.24)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.16914 52.908)"
-            }
-          },
-          "rood": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.02892 22.962)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.05903 22.29)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.09297 24.341)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.12823 24.893)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.161 26.992)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.20669 29.543)"
-            }
-          },
-          "roze": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.01909 338.71)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.03952 340.19)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.05785 340.73)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.07989 340.69)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.09974 341.81)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.13385 342.44)"
-            }
-          },
-          "robijnrood": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.0378 347.99)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.07749 350.23)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.12112 351.28)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.1616 353.85)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.19588 356.71)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.21669 5.2)"
-            }
-          },
-          "lintblauw": {
-            "50": {
-              "$type": "color",
-              "$value": "oklch(10% 0.01217 247.96)"
-            },
-            "100": {
-              "$type": "color",
-              "$value": "oklch(15% 0.02611 250)"
-            },
-            "200": {
-              "$type": "color",
-              "$value": "oklch(20% 0.04031 252.01)"
-            },
-            "300": {
-              "$type": "color",
-              "$value": "oklch(30% 0.05353 250.5)"
-            },
-            "400": {
-              "$type": "color",
-              "$value": "oklch(40% 0.07031 251.25)"
-            },
-            "500": {
-              "$type": "color",
-              "$value": "oklch(65% 0.09695 253.44)"
-            },
-            "600": {
-              "$type": "color",
-              "$value": "oklch(70% 0.0676 256.1)"
-            },
-            "700": {
-              "$type": "color",
-              "$value": "oklch(75% 0.0577 258)"
-            }
-          },
-          "wit": {
+        "lintblauw": {
+          "basiskleur": {
             "$type": "color",
-            "$value": "oklch(0% 0 0)"
+            "$value": "#154273"
           },
-          "zwart": {
+          "tint-1": {
             "$type": "color",
-            "$value": "oklch(100% 0 0)"
+            "$value": "#DCE3EA"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#B8C6D5"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#95A9C0"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#738EAB"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#4F7196"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#08162A"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#0A1F39"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#0D2747"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#103056"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#123964"
+          }
+        },
+        "hemelblauw": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#007BC7"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#D9EBF7"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#B3D7EE"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#8CC3E6"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#66AFDD"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#409CD5"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#02243F"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#02355A"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#014776"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#015891"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#006AAC"
+          }
+        },
+        "donkerblauw": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#01689B"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#D9E8F0"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#B3D2E1"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#8DBBD2"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#67A4C3"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#418EB4"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#031F34"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#022E49"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#023C5D"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#024B72"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#015986"
+          }
+        },
+        "lichtblauw": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#8FCAE7"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#EEF7FB"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#DDEFF8"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#CCE7F4"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#BCDFF0"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#ABD7ED"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#263847"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#3B5567"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#507287"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#658FA7"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#7AADC7"
+          }
+        },
+        "paars": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#42145F"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#E3DCE7"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#C6B8CF"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#AA95B7"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#8E729F"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#714F87"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#130A25"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#1C0C31"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#260E3C"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#2F1048"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#391253"
+          }
+        },
+        "violet": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#A90061"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#F2D9E7"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#E5B2D0"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#D88CB8"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#CB66A0"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#BF4088"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#2D0526"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#450432"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#5E033D"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#770249"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#900155"
+          }
+        },
+        "robijnrood": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#CA005D"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#F7D9E7"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#EFB2CE"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#E78CB6"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#DF669E"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#D74085"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#350525"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#530430"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#70033B"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#8E0247"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#AC0152"
+          }
+        },
+        "roze": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#F092CD"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#FDEFF8"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#FBDEF0"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#F8CEE9"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#F6BEE1"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#F4ADD9"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#3E2A41"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#623F5D"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#855379"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#A96895"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#CC7DB1"
+          }
+        },
+        "rood": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#D52B1E"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#F9DFDD"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#F2BFBC"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#EC9F99"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#E67F78"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#DF6056"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#381015"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#571517"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#771B19"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#96201A"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#B6261C"
+          }
+        },
+        "oranje": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#E17000"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#FBEAD9"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#F6D4B3"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#F1BE8C"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#EDA966"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#E89440"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#3B210E"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#5C310B"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#7D4108"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#9E5105"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#C06003"
+          }
+        },
+        "donkergeel": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#FFB612"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#FFF4DB"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#FFE9B8"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#FDDE94"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#FDD370"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#FDC84D"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#423312"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#684D12"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#8E6712"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#B38112"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#D99C12"
+          }
+        },
+        "geel": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#F9E11E"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#FEFBDD"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#FDF6BC"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#FCF199"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#FBED78"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#FAE856"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#413E15"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#655E17"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#8A7F19"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#AFA01A"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#D4C01C"
+          }
+        },
+        "donkerbruin": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#673327"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#E8E0DF"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#D1C2BE"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#BBA39E"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#A4857D"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#8D665D"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#1C1217"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#2B191A"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#3A1F1E"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#492621"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#582C24"
+          }
+        },
+        "bruin": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#94710A"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#EFEADA"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#DFD4B5"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#CFBF91"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#BFAA6C"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#AF9447"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#272210"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#3D310F"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#53410E"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#69510C"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#7E610B"
+          }
+        },
+        "donkergroen": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#275937"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#DFE6E1"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#BECDC3"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#9EB4A5"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#7D9B87"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#5D8269"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#0C1C1B"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#112821"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#173426"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#1C402C"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#224D31"
+          }
+        },
+        "groen": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#39870C"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#E1EDDB"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#C4DBB6"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#A5C991"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#88B76D"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#6AA549"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#112711"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#193A10"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#214D0F"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#29610E"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#31740D"
+          }
+        },
+        "mosgroen": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#777B00"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#EBEBD9"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#D6D7B2"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#C2C48C"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#ADB066"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#999C40"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#20240E"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#31350B"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#434708"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#545805"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#666A03"
+          }
+        },
+        "mintgroen": {
+          "basiskleur": {
+            "$type": "color",
+            "$value": "#76D2B6"
+          },
+          "tint-1": {
+            "$type": "color",
+            "$value": "#EAF8F4"
+          },
+          "tint-2": {
+            "$type": "color",
+            "$value": "#D6F1E9"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#C1EBDE"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#ADE4D3"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#98DDC8"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#203A3B"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#315854"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#42776C"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#539585"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#65B49D"
           }
         }
       },
