@@ -1231,60 +1231,6 @@
             "$value": "'RijksoverheidSerifWeb', 'Times New Roman', 'Roman', serif"
           }
         },
-        "font-size": {
-          "min": {
-            "sm": {
-              "$type": "fontSizes",
-              "$value": "0.875rem"
-            },
-            "md": {
-              "$type": "fontSizes",
-              "$value": "1rem"
-            },
-            "lg": {
-              "$type": "fontSizes",
-              "$value": "1.25rem"
-            },
-            "xl": {
-              "$type": "fontSizes",
-              "$value": "1.5rem"
-            },
-            "2xl": {
-              "$type": "fontSizes",
-              "$value": "1.75rem"
-            },
-            "3xl": {
-              "$type": "fontSizes",
-              "$value": "2rem"
-            }
-          },
-          "max": {
-            "sm": {
-              "$type": "fontSizes",
-              "$value": "1rem"
-            },
-            "md": {
-              "$type": "fontSizes",
-              "$value": "1.25rem"
-            },
-            "lg": {
-              "$type": "fontSizes",
-              "$value": "1.5rem"
-            },
-            "xl": {
-              "$type": "fontSizes",
-              "$value": "2rem"
-            },
-            "2xl": {
-              "$type": "fontSizes",
-              "$value": "2.5rem"
-            },
-            "3xl": {
-              "$type": "fontSizes",
-              "$value": "3rem"
-            }
-          }
-        },
         "font-weight": {
           "thin": {
             "$type": "fontWeights",
@@ -1297,16 +1243,6 @@
           "extra-bold": {
             "$type": "fontWeights",
             "$value": "ExtraBold"
-          }
-        },
-        "line-height": {
-          "sm": {
-            "$type": "lineHeights",
-            "$value": "125%"
-          },
-          "md": {
-            "$type": "lineHeights",
-            "$value": "150%"
           }
         }
       },
@@ -1488,31 +1424,31 @@
         "line-height": {
           "sm": {
             "$type": "lineHeights",
-            "$value": "{rhc.text.line-height.md}"
+            "$value": "150%"
           },
           "md": {
             "$type": "lineHeights",
-            "$value": "{rhc.text.line-height.md}"
+            "$value": "150%"
           },
           "lg": {
             "$type": "lineHeights",
-            "$value": "{rhc.text.line-height.md}"
+            "$value": "150%"
           },
           "xl": {
             "$type": "lineHeights",
-            "$value": "{rhc.text.line-height.sm}"
+            "$value": "125%"
           },
           "2xl": {
             "$type": "lineHeights",
-            "$value": "{rhc.text.line-height.sm}"
+            "$value": "125%"
           },
           "3xl": {
             "$type": "lineHeights",
-            "$value": "{rhc.text.line-height.sm}"
+            "$value": "125%"
           },
           "4xl": {
             "$type": "lineHeights",
-            "$value": "{rhc.text.line-height.sm}"
+            "$value": "125%"
           }
         }
       },
