@@ -2,53 +2,7 @@
   "brand": {
     "rhc": {
       "color": {
-        "hemelblauw": {
-          "hemelblauw-50": {
-            "$type": "color",
-            "$value": "#EBF4FB"
-          },
-          "hemelblauw-100": {
-            "$type": "color",
-            "$value": "#D9EBF7"
-          },
-          "hemelblauw-200": {
-            "$type": "color",
-            "$value": "#B2D7EE"
-          },
-          "hemelblauw-300": {
-            "$type": "color",
-            "$value": "#8CC3E6"
-          },
-          "hemelblauw-400": {
-            "$type": "color",
-            "$value": "#66AFDD"
-          },
-          "hemelblauw-500": {
-            "$type": "color",
-            "$value": "#409CD5"
-          },
-          "hemelblauw-600": {
-            "$type": "color",
-            "$value": "#007BC7"
-          },
-          "hemelblauw-700": {
-            "$type": "color",
-            "$value": "#0069A9"
-          },
-          "hemelblauw-800": {
-            "$type": "color",
-            "$value": "#00568B"
-          },
-          "hemelblauw-900": {
-            "$type": "color",
-            "$value": "#00446D"
-          }
-        },
         "neutrals": {
-          "white": {
-            "$type": "color",
-            "$value": "#FFFFFF"
-          },
           "neutral-50": {
             "$type": "color",
             "$value": "#F8FAFC"
@@ -88,174 +42,10 @@
           "neutral-900": {
             "$type": "color",
             "$value": "#0F172A"
-          }
-        },
-        "rood": {
-          "rood-50": {
-            "$type": "color",
-            "$value": "#FCEEED"
           },
-          "rood-100": {
+          "white": {
             "$type": "color",
-            "$value": "#F9DFDD"
-          },
-          "rood-200": {
-            "$type": "color",
-            "$value": "#F2BFBB"
-          },
-          "rood-300": {
-            "$type": "color",
-            "$value": "#EC9F99"
-          },
-          "rood-400": {
-            "$type": "color",
-            "$value": "#E67F78"
-          },
-          "rood-500": {
-            "$type": "color",
-            "$value": "#DF6056"
-          },
-          "rood-600": {
-            "$type": "color",
-            "$value": "#D52B1E"
-          },
-          "rood-700": {
-            "$type": "color",
-            "$value": "#B5251A"
-          },
-          "rood-800": {
-            "$type": "color",
-            "$value": "#951E15"
-          },
-          "rood-900": {
-            "$type": "color",
-            "$value": "#751811"
-          }
-        },
-        "paars": {
-          "paars-50": {
-            "$type": "color",
-            "$value": "#F0ECF2"
-          },
-          "paars-100": {
-            "$type": "color",
-            "$value": "#E3DCE7"
-          },
-          "paars-200": {
-            "$type": "color",
-            "$value": "#C6B8CE"
-          },
-          "paars-300": {
-            "$type": "color",
-            "$value": "#A995B7"
-          },
-          "paars-400": {
-            "$type": "color",
-            "$value": "#8D729F"
-          },
-          "paars-500": {
-            "$type": "color",
-            "$value": "#714F87"
-          },
-          "paars-600": {
-            "$type": "color",
-            "$value": "#42145F"
-          },
-          "paars-700": {
-            "$type": "color",
-            "$value": "#381151"
-          },
-          "paars-800": {
-            "$type": "color",
-            "$value": "#2E0E43"
-          },
-          "paars-900": {
-            "$type": "color",
-            "$value": "#240B34"
-          }
-        },
-        "robijnrood": {
-          "robijnrood-50": {
-            "$type": "color",
-            "$value": "#FBEBF2"
-          },
-          "robijnrood-100": {
-            "$type": "color",
-            "$value": "#F7D9E7"
-          },
-          "robijnrood-200": {
-            "$type": "color",
-            "$value": "#EFB2CE"
-          },
-          "robijnrood-300": {
-            "$type": "color",
-            "$value": "#E78CB6"
-          },
-          "robijnrood-400": {
-            "$type": "color",
-            "$value": "#DF669D"
-          },
-          "robijnrood-500": {
-            "$type": "color",
-            "$value": "#D74085"
-          },
-          "robijnrood-600": {
-            "$type": "color",
-            "$value": "#CA005D"
-          },
-          "robijnrood-700": {
-            "$type": "color",
-            "$value": "#AC004F"
-          },
-          "robijnrood-800": {
-            "$type": "color",
-            "$value": "#8D0041"
-          },
-          "robijnrood-900": {
-            "$type": "color",
-            "$value": "#6F0033"
-          }
-        },
-        "donkerbruin": {
-          "donkerbruin-50": {
-            "$type": "color",
-            "$value": "#F3EFEE"
-          },
-          "donkerbruin-100": {
-            "$type": "color",
-            "$value": "#E8E0DF"
-          },
-          "donkerbruin-200": {
-            "$type": "color",
-            "$value": "#D1C1BD"
-          },
-          "donkerbruin-300": {
-            "$type": "color",
-            "$value": "#BAA39D"
-          },
-          "donkerbruin-400": {
-            "$type": "color",
-            "$value": "#A3847D"
-          },
-          "donkerbruin-500": {
-            "$type": "color",
-            "$value": "#8D665D"
-          },
-          "donkerbruin-600": {
-            "$type": "color",
-            "$value": "#673327"
-          },
-          "donkerbruin-700": {
-            "$type": "color",
-            "$value": "#582B21"
-          },
-          "donkerbruin-800": {
-            "$type": "color",
-            "$value": "#48241B"
-          },
-          "donkerbruin-900": {
-            "$type": "color",
-            "$value": "#391C15"
+            "$value": "#FFFFFF"
           }
         },
         "lintblauw": {
@@ -300,382 +90,46 @@
             "$value": "#0C243F"
           }
         },
-        "roze": {
-          "roze-50": {
+        "hemelblauw": {
+          "hemelblauw-50": {
             "$type": "color",
-            "$value": "#FEF6FB"
+            "$value": "#EBF4FB"
           },
-          "roze-100": {
+          "hemelblauw-100": {
             "$type": "color",
-            "$value": "#FDEFF8"
+            "$value": "#D9EBF7"
           },
-          "roze-200": {
+          "hemelblauw-200": {
             "$type": "color",
-            "$value": "#FBDEF0"
+            "$value": "#B2D7EE"
           },
-          "roze-300": {
+          "hemelblauw-300": {
             "$type": "color",
-            "$value": "#F8CEE8"
+            "$value": "#8CC3E6"
           },
-          "roze-400": {
+          "hemelblauw-400": {
             "$type": "color",
-            "$value": "#F6BDE1"
+            "$value": "#66AFDD"
           },
-          "roze-500": {
+          "hemelblauw-500": {
             "$type": "color",
-            "$value": "#F4ADD9"
+            "$value": "#409CD5"
           },
-          "roze-600": {
+          "hemelblauw-600": {
             "$type": "color",
-            "$value": "#F092CD"
+            "$value": "#007BC7"
           },
-          "roze-700": {
+          "hemelblauw-700": {
             "$type": "color",
-            "$value": "#CC7CAE"
+            "$value": "#0069A9"
           },
-          "roze-800": {
+          "hemelblauw-800": {
             "$type": "color",
-            "$value": "#A86690"
+            "$value": "#00568B"
           },
-          "roze-900": {
+          "hemelblauw-900": {
             "$type": "color",
-            "$value": "#845071"
-          }
-        },
-        "mintgroen": {
-          "mintgroen-50": {
-            "$type": "color",
-            "$value": "#F4FBF9"
-          },
-          "mintgroen-100": {
-            "$type": "color",
-            "$value": "#EAF8F4"
-          },
-          "mintgroen-200": {
-            "$type": "color",
-            "$value": "#D5F1E9"
-          },
-          "mintgroen-300": {
-            "$type": "color",
-            "$value": "#C1EBDE"
-          },
-          "mintgroen-400": {
-            "$type": "color",
-            "$value": "#ACE4D3"
-          },
-          "mintgroen-500": {
-            "$type": "color",
-            "$value": "#98DDC8"
-          },
-          "mintgroen-600": {
-            "$type": "color",
-            "$value": "#76D2B6"
-          },
-          "mintgroen-700": {
-            "$type": "color",
-            "$value": "#64B39B"
-          },
-          "mintgroen-800": {
-            "$type": "color",
-            "$value": "#53937F"
-          },
-          "mintgroen-900": {
-            "$type": "color",
-            "$value": "#417464"
-          }
-        },
-        "donkergroen": {
-          "donkergroen-50": {
-            "$type": "color",
-            "$value": "#EEF2EF"
-          },
-          "donkergroen-100": {
-            "$type": "color",
-            "$value": "#DEE6E1"
-          },
-          "donkergroen-200": {
-            "$type": "color",
-            "$value": "#BDCDC2"
-          },
-          "donkergroen-300": {
-            "$type": "color",
-            "$value": "#9DB4A4"
-          },
-          "donkergroen-400": {
-            "$type": "color",
-            "$value": "#7D9B87"
-          },
-          "donkergroen-500": {
-            "$type": "color",
-            "$value": "#5D8269"
-          },
-          "donkergroen-600": {
-            "$type": "color",
-            "$value": "#275937"
-          },
-          "donkergroen-700": {
-            "$type": "color",
-            "$value": "#214C2F"
-          },
-          "donkergroen-800": {
-            "$type": "color",
-            "$value": "#1B3E27"
-          },
-          "donkergroen-900": {
-            "$type": "color",
-            "$value": "#15311E"
-          }
-        },
-        "bruin": {
-          "bruin-50": {
-            "$type": "color",
-            "$value": "#F6F4EB"
-          },
-          "bruin-100": {
-            "$type": "color",
-            "$value": "#EFEADA"
-          },
-          "bruin-200": {
-            "$type": "color",
-            "$value": "#DFD4B5"
-          },
-          "bruin-300": {
-            "$type": "color",
-            "$value": "#CFBF90"
-          },
-          "bruin-400": {
-            "$type": "color",
-            "$value": "#BFA96C"
-          },
-          "bruin-500": {
-            "$type": "color",
-            "$value": "#AF9447"
-          },
-          "bruin-600": {
-            "$type": "color",
-            "$value": "#94710A"
-          },
-          "bruin-700": {
-            "$type": "color",
-            "$value": "#7E6009"
-          },
-          "bruin-800": {
-            "$type": "color",
-            "$value": "#684F07"
-          },
-          "bruin-900": {
-            "$type": "color",
-            "$value": "#513E06"
-          }
-        },
-        "groen": {
-          "groen-50": {
-            "$type": "color",
-            "$value": "#EFF5EC"
-          },
-          "groen-100": {
-            "$type": "color",
-            "$value": "#E1EDDA"
-          },
-          "groen-200": {
-            "$type": "color",
-            "$value": "#C3DBB5"
-          },
-          "groen-300": {
-            "$type": "color",
-            "$value": "#A5C991"
-          },
-          "groen-400": {
-            "$type": "color",
-            "$value": "#88B76D"
-          },
-          "groen-500": {
-            "$type": "color",
-            "$value": "#6AA549"
-          },
-          "groen-600": {
-            "$type": "color",
-            "$value": "#347600"
-          },
-          "groen-700": {
-            "$type": "color",
-            "$value": "#30730A"
-          },
-          "groen-800": {
-            "$type": "color",
-            "$value": "#285F08"
-          },
-          "groen-900": {
-            "$type": "color",
-            "$value": "#1F4A07"
-          }
-        },
-        "violet": {
-          "violet-50": {
-            "$type": "color",
-            "$value": "#F8EBF2"
-          },
-          "violet-100": {
-            "$type": "color",
-            "$value": "#F2D9E7"
-          },
-          "violet-200": {
-            "$type": "color",
-            "$value": "#E5B2CF"
-          },
-          "violet-300": {
-            "$type": "color",
-            "$value": "#D88CB7"
-          },
-          "violet-400": {
-            "$type": "color",
-            "$value": "#CB66A0"
-          },
-          "violet-500": {
-            "$type": "color",
-            "$value": "#BE4088"
-          },
-          "violet-600": {
-            "$type": "color",
-            "$value": "#A90061"
-          },
-          "violet-700": {
-            "$type": "color",
-            "$value": "#900052"
-          },
-          "violet-800": {
-            "$type": "color",
-            "$value": "#760044"
-          },
-          "violet-900": {
-            "$type": "color",
-            "$value": "#5D0035"
-          }
-        },
-        "donkergeel": {
-          "donkergeel-50": {
-            "$type": "color",
-            "$value": "#FFF9EC"
-          },
-          "donkergeel-100": {
-            "$type": "color",
-            "$value": "#FEF4DB"
-          },
-          "donkergeel-200": {
-            "$type": "color",
-            "$value": "#FEE9B7"
-          },
-          "donkergeel-300": {
-            "$type": "color",
-            "$value": "#FDDE94"
-          },
-          "donkergeel-400": {
-            "$type": "color",
-            "$value": "#FDD370"
-          },
-          "donkergeel-500": {
-            "$type": "color",
-            "$value": "#FDC84D"
-          },
-          "donkergeel-600": {
-            "$type": "color",
-            "$value": "#FFB612"
-          },
-          "donkergeel-700": {
-            "$type": "color",
-            "$value": "#D99B0F"
-          },
-          "donkergeel-800": {
-            "$type": "color",
-            "$value": "#B37F0D"
-          },
-          "donkergeel-900": {
-            "$type": "color",
-            "$value": "#8C640A"
-          }
-        },
-        "oranje": {
-          "oranje-50": {
-            "$type": "color",
-            "$value": "#FDF4EC"
-          },
-          "oranje-100": {
-            "$type": "color",
-            "$value": "#FBEAD9"
-          },
-          "oranje-200": {
-            "$type": "color",
-            "$value": "#F6D4B2"
-          },
-          "oranje-300": {
-            "$type": "color",
-            "$value": "#F1BE8C"
-          },
-          "oranje-400": {
-            "$type": "color",
-            "$value": "#EDA966"
-          },
-          "oranje-500": {
-            "$type": "color",
-            "$value": "#E89440"
-          },
-          "oranje-600": {
-            "$type": "color",
-            "$value": "#E17000"
-          },
-          "oranje-700": {
-            "$type": "color",
-            "$value": "#BF5F00"
-          },
-          "oranje-800": {
-            "$type": "color",
-            "$value": "#9E4E00"
-          },
-          "oranje-900": {
-            "$type": "color",
-            "$value": "#7C3E00"
-          }
-        },
-        "mosgroen": {
-          "mosgroen-50": {
-            "$type": "color",
-            "$value": "#F4F4EB"
-          },
-          "mosgroen-100": {
-            "$type": "color",
-            "$value": "#EBEBD9"
-          },
-          "mosgroen-200": {
-            "$type": "color",
-            "$value": "#D6D7B2"
-          },
-          "mosgroen-300": {
-            "$type": "color",
-            "$value": "#C1C38C"
-          },
-          "mosgroen-400": {
-            "$type": "color",
-            "$value": "#ADAF66"
-          },
-          "mosgroen-500": {
-            "$type": "color",
-            "$value": "#999C40"
-          },
-          "mosgroen-600": {
-            "$type": "color",
-            "$value": "#777B00"
-          },
-          "mosgroen-700": {
-            "$type": "color",
-            "$value": "#656900"
-          },
-          "mosgroen-800": {
-            "$type": "color",
-            "$value": "#535600"
-          },
-          "mosgroen-900": {
-            "$type": "color",
-            "$value": "#414400"
+            "$value": "#00446D"
           }
         },
         "donkerblauw": {
@@ -762,6 +216,300 @@
             "$value": "#4F6F7F"
           }
         },
+        "paars": {
+          "paars-50": {
+            "$type": "color",
+            "$value": "#F0ECF2"
+          },
+          "paars-100": {
+            "$type": "color",
+            "$value": "#E3DCE7"
+          },
+          "paars-200": {
+            "$type": "color",
+            "$value": "#C6B8CE"
+          },
+          "paars-300": {
+            "$type": "color",
+            "$value": "#A995B7"
+          },
+          "paars-400": {
+            "$type": "color",
+            "$value": "#8D729F"
+          },
+          "paars-500": {
+            "$type": "color",
+            "$value": "#714F87"
+          },
+          "paars-600": {
+            "$type": "color",
+            "$value": "#42145F"
+          },
+          "paars-700": {
+            "$type": "color",
+            "$value": "#381151"
+          },
+          "paars-800": {
+            "$type": "color",
+            "$value": "#2E0E43"
+          },
+          "paars-900": {
+            "$type": "color",
+            "$value": "#240B34"
+          }
+        },
+        "violet": {
+          "violet-50": {
+            "$type": "color",
+            "$value": "#F8EBF2"
+          },
+          "violet-100": {
+            "$type": "color",
+            "$value": "#F2D9E7"
+          },
+          "violet-200": {
+            "$type": "color",
+            "$value": "#E5B2CF"
+          },
+          "violet-300": {
+            "$type": "color",
+            "$value": "#D88CB7"
+          },
+          "violet-400": {
+            "$type": "color",
+            "$value": "#CB66A0"
+          },
+          "violet-500": {
+            "$type": "color",
+            "$value": "#BE4088"
+          },
+          "violet-600": {
+            "$type": "color",
+            "$value": "#A90061"
+          },
+          "violet-700": {
+            "$type": "color",
+            "$value": "#900052"
+          },
+          "violet-800": {
+            "$type": "color",
+            "$value": "#760044"
+          },
+          "violet-900": {
+            "$type": "color",
+            "$value": "#5D0035"
+          }
+        },
+        "robijnrood": {
+          "robijnrood-50": {
+            "$type": "color",
+            "$value": "#FBEBF2"
+          },
+          "robijnrood-100": {
+            "$type": "color",
+            "$value": "#F7D9E7"
+          },
+          "robijnrood-200": {
+            "$type": "color",
+            "$value": "#EFB2CE"
+          },
+          "robijnrood-300": {
+            "$type": "color",
+            "$value": "#E78CB6"
+          },
+          "robijnrood-400": {
+            "$type": "color",
+            "$value": "#DF669D"
+          },
+          "robijnrood-500": {
+            "$type": "color",
+            "$value": "#D74085"
+          },
+          "robijnrood-600": {
+            "$type": "color",
+            "$value": "#CA005D"
+          },
+          "robijnrood-700": {
+            "$type": "color",
+            "$value": "#AC004F"
+          },
+          "robijnrood-800": {
+            "$type": "color",
+            "$value": "#8D0041"
+          },
+          "robijnrood-900": {
+            "$type": "color",
+            "$value": "#6F0033"
+          }
+        },
+        "roze": {
+          "roze-50": {
+            "$type": "color",
+            "$value": "#FEF6FB"
+          },
+          "roze-100": {
+            "$type": "color",
+            "$value": "#FDEFF8"
+          },
+          "roze-200": {
+            "$type": "color",
+            "$value": "#FBDEF0"
+          },
+          "roze-300": {
+            "$type": "color",
+            "$value": "#F8CEE8"
+          },
+          "roze-400": {
+            "$type": "color",
+            "$value": "#F6BDE1"
+          },
+          "roze-500": {
+            "$type": "color",
+            "$value": "#F4ADD9"
+          },
+          "roze-600": {
+            "$type": "color",
+            "$value": "#F092CD"
+          },
+          "roze-700": {
+            "$type": "color",
+            "$value": "#CC7CAE"
+          },
+          "roze-800": {
+            "$type": "color",
+            "$value": "#A86690"
+          },
+          "roze-900": {
+            "$type": "color",
+            "$value": "#845071"
+          }
+        },
+        "rood": {
+          "rood-50": {
+            "$type": "color",
+            "$value": "#FCEEED"
+          },
+          "rood-100": {
+            "$type": "color",
+            "$value": "#F9DFDD"
+          },
+          "rood-200": {
+            "$type": "color",
+            "$value": "#F2BFBB"
+          },
+          "rood-300": {
+            "$type": "color",
+            "$value": "#EC9F99"
+          },
+          "rood-400": {
+            "$type": "color",
+            "$value": "#E67F78"
+          },
+          "rood-500": {
+            "$type": "color",
+            "$value": "#DF6056"
+          },
+          "rood-600": {
+            "$type": "color",
+            "$value": "#D52B1E"
+          },
+          "rood-700": {
+            "$type": "color",
+            "$value": "#B5251A"
+          },
+          "rood-800": {
+            "$type": "color",
+            "$value": "#951E15"
+          },
+          "rood-900": {
+            "$type": "color",
+            "$value": "#751811"
+          }
+        },
+        "oranje": {
+          "oranje-50": {
+            "$type": "color",
+            "$value": "#FDF4EC"
+          },
+          "oranje-100": {
+            "$type": "color",
+            "$value": "#FBEAD9"
+          },
+          "oranje-200": {
+            "$type": "color",
+            "$value": "#F6D4B2"
+          },
+          "oranje-300": {
+            "$type": "color",
+            "$value": "#F1BE8C"
+          },
+          "oranje-400": {
+            "$type": "color",
+            "$value": "#EDA966"
+          },
+          "oranje-500": {
+            "$type": "color",
+            "$value": "#E89440"
+          },
+          "oranje-600": {
+            "$type": "color",
+            "$value": "#E17000"
+          },
+          "oranje-700": {
+            "$type": "color",
+            "$value": "#BF5F00"
+          },
+          "oranje-800": {
+            "$type": "color",
+            "$value": "#9E4E00"
+          },
+          "oranje-900": {
+            "$type": "color",
+            "$value": "#7C3E00"
+          }
+        },
+        "donkergeel": {
+          "donkergeel-50": {
+            "$type": "color",
+            "$value": "#FFF9EC"
+          },
+          "donkergeel-100": {
+            "$type": "color",
+            "$value": "#FEF4DB"
+          },
+          "donkergeel-200": {
+            "$type": "color",
+            "$value": "#FEE9B7"
+          },
+          "donkergeel-300": {
+            "$type": "color",
+            "$value": "#FDDE94"
+          },
+          "donkergeel-400": {
+            "$type": "color",
+            "$value": "#FDD370"
+          },
+          "donkergeel-500": {
+            "$type": "color",
+            "$value": "#FDC84D"
+          },
+          "donkergeel-600": {
+            "$type": "color",
+            "$value": "#FFB612"
+          },
+          "donkergeel-700": {
+            "$type": "color",
+            "$value": "#D99B0F"
+          },
+          "donkergeel-800": {
+            "$type": "color",
+            "$value": "#B37F0D"
+          },
+          "donkergeel-900": {
+            "$type": "color",
+            "$value": "#8C640A"
+          }
+        },
         "geel": {
           "geel-50": {
             "$type": "color",
@@ -802,6 +550,258 @@
           "geel-900": {
             "$type": "color",
             "$value": "#8A7F19"
+          }
+        },
+        "donkerbruin": {
+          "donkerbruin-50": {
+            "$type": "color",
+            "$value": "#F3EFEE"
+          },
+          "donkerbruin-100": {
+            "$type": "color",
+            "$value": "#E8E0DF"
+          },
+          "donkerbruin-200": {
+            "$type": "color",
+            "$value": "#D1C1BD"
+          },
+          "donkerbruin-300": {
+            "$type": "color",
+            "$value": "#BAA39D"
+          },
+          "donkerbruin-400": {
+            "$type": "color",
+            "$value": "#A3847D"
+          },
+          "donkerbruin-500": {
+            "$type": "color",
+            "$value": "#8D665D"
+          },
+          "donkerbruin-600": {
+            "$type": "color",
+            "$value": "#673327"
+          },
+          "donkerbruin-700": {
+            "$type": "color",
+            "$value": "#582B21"
+          },
+          "donkerbruin-800": {
+            "$type": "color",
+            "$value": "#48241B"
+          },
+          "donkerbruin-900": {
+            "$type": "color",
+            "$value": "#391C15"
+          }
+        },
+        "bruin": {
+          "bruin-50": {
+            "$type": "color",
+            "$value": "#F6F4EB"
+          },
+          "bruin-100": {
+            "$type": "color",
+            "$value": "#EFEADA"
+          },
+          "bruin-200": {
+            "$type": "color",
+            "$value": "#DFD4B5"
+          },
+          "bruin-300": {
+            "$type": "color",
+            "$value": "#CFBF90"
+          },
+          "bruin-400": {
+            "$type": "color",
+            "$value": "#BFA96C"
+          },
+          "bruin-500": {
+            "$type": "color",
+            "$value": "#AF9447"
+          },
+          "bruin-600": {
+            "$type": "color",
+            "$value": "#94710A"
+          },
+          "bruin-700": {
+            "$type": "color",
+            "$value": "#7E6009"
+          },
+          "bruin-800": {
+            "$type": "color",
+            "$value": "#684F07"
+          },
+          "bruin-900": {
+            "$type": "color",
+            "$value": "#513E06"
+          }
+        },
+        "donkergroen": {
+          "donkergroen-50": {
+            "$type": "color",
+            "$value": "#EEF2EF"
+          },
+          "donkergroen-100": {
+            "$type": "color",
+            "$value": "#DEE6E1"
+          },
+          "donkergroen-200": {
+            "$type": "color",
+            "$value": "#BDCDC2"
+          },
+          "donkergroen-300": {
+            "$type": "color",
+            "$value": "#9DB4A4"
+          },
+          "donkergroen-400": {
+            "$type": "color",
+            "$value": "#7D9B87"
+          },
+          "donkergroen-500": {
+            "$type": "color",
+            "$value": "#5D8269"
+          },
+          "donkergroen-600": {
+            "$type": "color",
+            "$value": "#275937"
+          },
+          "donkergroen-700": {
+            "$type": "color",
+            "$value": "#214C2F"
+          },
+          "donkergroen-800": {
+            "$type": "color",
+            "$value": "#1B3E27"
+          },
+          "donkergroen-900": {
+            "$type": "color",
+            "$value": "#15311E"
+          }
+        },
+        "groen": {
+          "groen-50": {
+            "$type": "color",
+            "$value": "#EFF5EC"
+          },
+          "groen-100": {
+            "$type": "color",
+            "$value": "#E1EDDA"
+          },
+          "groen-200": {
+            "$type": "color",
+            "$value": "#C3DBB5"
+          },
+          "groen-300": {
+            "$type": "color",
+            "$value": "#A5C991"
+          },
+          "groen-400": {
+            "$type": "color",
+            "$value": "#88B76D"
+          },
+          "groen-500": {
+            "$type": "color",
+            "$value": "#6AA549"
+          },
+          "groen-600": {
+            "$type": "color",
+            "$value": "#347600"
+          },
+          "groen-700": {
+            "$type": "color",
+            "$value": "#30730A"
+          },
+          "groen-800": {
+            "$type": "color",
+            "$value": "#285F08"
+          },
+          "groen-900": {
+            "$type": "color",
+            "$value": "#1F4A07"
+          }
+        },
+        "mosgroen": {
+          "mosgroen-50": {
+            "$type": "color",
+            "$value": "#F4F4EB"
+          },
+          "mosgroen-100": {
+            "$type": "color",
+            "$value": "#EBEBD9"
+          },
+          "mosgroen-200": {
+            "$type": "color",
+            "$value": "#D6D7B2"
+          },
+          "mosgroen-300": {
+            "$type": "color",
+            "$value": "#C1C38C"
+          },
+          "mosgroen-400": {
+            "$type": "color",
+            "$value": "#ADAF66"
+          },
+          "mosgroen-500": {
+            "$type": "color",
+            "$value": "#999C40"
+          },
+          "mosgroen-600": {
+            "$type": "color",
+            "$value": "#777B00"
+          },
+          "mosgroen-700": {
+            "$type": "color",
+            "$value": "#656900"
+          },
+          "mosgroen-800": {
+            "$type": "color",
+            "$value": "#535600"
+          },
+          "mosgroen-900": {
+            "$type": "color",
+            "$value": "#414400"
+          }
+        },
+        "mintgroen": {
+          "mintgroen-50": {
+            "$type": "color",
+            "$value": "#F4FBF9"
+          },
+          "mintgroen-100": {
+            "$type": "color",
+            "$value": "#EAF8F4"
+          },
+          "mintgroen-200": {
+            "$type": "color",
+            "$value": "#D5F1E9"
+          },
+          "mintgroen-300": {
+            "$type": "color",
+            "$value": "#C1EBDE"
+          },
+          "mintgroen-400": {
+            "$type": "color",
+            "$value": "#ACE4D3"
+          },
+          "mintgroen-500": {
+            "$type": "color",
+            "$value": "#98DDC8"
+          },
+          "mintgroen-600": {
+            "$type": "color",
+            "$value": "#76D2B6"
+          },
+          "mintgroen-700": {
+            "$type": "color",
+            "$value": "#64B39B"
+          },
+          "mintgroen-800": {
+            "$type": "color",
+            "$value": "#53937F"
+          },
+          "mintgroen-900": {
+            "$type": "color",
+            "$value": "#417464"
           }
         }
       },
