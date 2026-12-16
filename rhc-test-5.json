@@ -2,806 +2,752 @@
   "brand": {
     "rhc": {
       "color": {
-        "neutrals": {
-          "neutral-50": {
+        "wit": {
+          "$type": "color",
+          "$value": "oklch(1 0 0)"
+        },
+        "cool-gray": {
+          "50": {
             "$type": "color",
-            "$value": "#F8FAFC"
+            "$value": "oklch(0.9842 0.0034 247.86)"
           },
-          "neutral-100": {
+          "100": {
             "$type": "color",
-            "$value": "#F1F5F9"
+            "$value": "oklch(0.9683 0.0069 247.9)"
           },
-          "neutral-200": {
+          "200": {
             "$type": "color",
-            "$value": "#E2E8F0"
+            "$value": "oklch(0.9288 0.0126 255.51)"
           },
-          "neutral-300": {
+          "300": {
             "$type": "color",
-            "$value": "#CBD5E1"
+            "$value": "oklch(0.869 0.0198 252.89)"
           },
-          "neutral-400": {
+          "400": {
             "$type": "color",
-            "$value": "#94A3B8"
+            "$value": "oklch(0.7107 0.0351 256.79)"
           },
-          "neutral-500": {
+          "500": {
             "$type": "color",
-            "$value": "#64748B"
+            "$value": "oklch(0.5544 0.0407 257.42)"
           },
-          "neutral-600": {
+          "600": {
             "$type": "color",
-            "$value": "#475569"
+            "$value": "oklch(0.4455 0.0374 257.28)"
           },
-          "neutral-700": {
+          "700": {
             "$type": "color",
-            "$value": "#334155"
+            "$value": "oklch(0.3717 0.0392 257.29)"
           },
-          "neutral-800": {
+          "800": {
             "$type": "color",
-            "$value": "#1E293B"
+            "$value": "oklch(0.2795 0.0368 260.03)"
           },
-          "neutral-900": {
+          "900": {
             "$type": "color",
-            "$value": "#0F172A"
-          },
-          "white": {
-            "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "oklch(0.2077 0.0398 265.75)"
           }
         },
         "lintblauw": {
-          "lintblauw-50": {
+          "50": {
             "$type": "color",
-            "$value": "#ECF0F4"
+            "$value": "oklch(0.9822 0.0067 253.44)"
           },
-          "lintblauw-100": {
+          "100": {
             "$type": "color",
-            "$value": "#DCE3EA"
+            "$value": "oklch(0.9664 0.0108 253.44)"
           },
-          "lintblauw-200": {
+          "200": {
             "$type": "color",
-            "$value": "#B8C6D5"
+            "$value": "oklch(0.9287 0.0191 253.44)"
           },
-          "lintblauw-300": {
+          "300": {
             "$type": "color",
-            "$value": "#95A9C0"
+            "$value": "oklch(0.8689 0.0301 253.44)"
           },
-          "lintblauw-400": {
+          "400": {
             "$type": "color",
-            "$value": "#738EAB"
+            "$value": "oklch(0.7528 0.0484 253.44)"
           },
-          "lintblauw-500": {
+          "500": {
             "$type": "color",
-            "$value": "#4F7196"
+            "$value": "oklch(0.3762 0.0969 253.44)",
+            "$description": "Basiskleur Rijkshuisstijl (#154273)"
           },
-          "lintblauw-600": {
+          "600": {
             "$type": "color",
-            "$value": "#154273"
+            "$value": "oklch(0.3443 0.0911 253.44)"
           },
-          "lintblauw-700": {
+          "700": {
             "$type": "color",
-            "$value": "#123862"
+            "$value": "oklch(0.3096 0.0846 253.44)"
           },
-          "lintblauw-800": {
+          "800": {
             "$type": "color",
-            "$value": "#0F2E51"
-          },
-          "lintblauw-900": {
-            "$type": "color",
-            "$value": "#0C243F"
+            "$value": "oklch(0.27 0.0769 253.44)"
           }
         },
         "hemelblauw": {
-          "hemelblauw-50": {
+          "50": {
             "$type": "color",
-            "$value": "#EBF4FB"
+            "$value": "oklch(0.9822 0.0089 246.59)"
           },
-          "hemelblauw-100": {
+          "100": {
             "$type": "color",
-            "$value": "#D9EBF7"
+            "$value": "oklch(0.9669 0.0166 246.59)"
           },
-          "hemelblauw-200": {
+          "200": {
             "$type": "color",
-            "$value": "#B2D7EE"
+            "$value": "oklch(0.9288 0.0363 246.59)"
           },
-          "hemelblauw-300": {
+          "300": {
             "$type": "color",
-            "$value": "#8CC3E6"
+            "$value": "oklch(0.8689 0.0601 246.59)"
           },
-          "hemelblauw-400": {
+          "400": {
             "$type": "color",
-            "$value": "#66AFDD"
+            "$value": "oklch(0.7516 0.0971 246.59)"
           },
-          "hemelblauw-500": {
+          "500": {
             "$type": "color",
-            "$value": "#409CD5"
+            "$value": "oklch(0.5662 0.1475 246.59)",
+            "$description": "Basiskleur Rijkshuisstijl (#007BC7)"
           },
-          "hemelblauw-600": {
+          "600": {
             "$type": "color",
-            "$value": "#007BC7"
+            "$value": "oklch(0.4715 0.123 246.59)"
           },
-          "hemelblauw-700": {
+          "700": {
             "$type": "color",
-            "$value": "#0069A9"
+            "$value": "oklch(0.3774 0.0985 246.59)"
           },
-          "hemelblauw-800": {
+          "800": {
             "$type": "color",
-            "$value": "#00568B"
-          },
-          "hemelblauw-900": {
-            "$type": "color",
-            "$value": "#00446D"
+            "$value": "oklch(0.2672 0.0701 246.59)"
           }
         },
         "donkerblauw": {
-          "donkerblauw-50": {
+          "50": {
             "$type": "color",
-            "$value": "#EBF3F7"
+            "$value": "oklch(0.9833 0.0088 240.39)"
           },
-          "donkerblauw-100": {
+          "100": {
             "$type": "color",
-            "$value": "#D9E8F0"
+            "$value": "oklch(0.9663 0.0149 240.39)"
           },
-          "donkerblauw-200": {
+          "200": {
             "$type": "color",
-            "$value": "#B2D1E1"
+            "$value": "oklch(0.9284 0.0262 240.39)"
           },
-          "donkerblauw-300": {
+          "300": {
             "$type": "color",
-            "$value": "#8CBBD2"
+            "$value": "oklch(0.8689 0.0412 240.39)"
           },
-          "donkerblauw-400": {
+          "400": {
             "$type": "color",
-            "$value": "#66A4C3"
+            "$value": "oklch(0.7512 0.0666 240.39)"
           },
-          "donkerblauw-500": {
+          "500": {
             "$type": "color",
-            "$value": "#408EB4"
+            "$value": "oklch(0.4937 0.1135 240.39)",
+            "$description": "Basiskleur Rijkshuisstijl (#01689B)"
           },
-          "donkerblauw-600": {
+          "600": {
             "$type": "color",
-            "$value": "#01689B"
+            "$value": "oklch(0.4238 0.0979 240.39)"
           },
-          "donkerblauw-700": {
+          "700": {
             "$type": "color",
-            "$value": "#015884"
+            "$value": "oklch(0.3509 0.0811 240.39)"
           },
-          "donkerblauw-800": {
+          "800": {
             "$type": "color",
-            "$value": "#01496D"
-          },
-          "donkerblauw-900": {
-            "$type": "color",
-            "$value": "#013955"
+            "$value": "oklch(0.2661 0.0618 240.39)"
           }
         },
         "lichtblauw": {
-          "lichtblauw-50": {
+          "50": {
             "$type": "color",
-            "$value": "#F6FBFD"
+            "$value": "oklch(0.9814 0.011 230.01)"
           },
-          "lichtblauw-100": {
+          "100": {
             "$type": "color",
-            "$value": "#EEF7FC"
+            "$value": "oklch(0.9652 0.0204 230.01)"
           },
-          "lichtblauw-200": {
+          "200": {
             "$type": "color",
-            "$value": "#DDEFF8"
+            "$value": "oklch(0.9281 0.0351 230.01)"
           },
-          "lichtblauw-300": {
+          "300": {
             "$type": "color",
-            "$value": "#CCE7F4"
+            "$value": "oklch(0.8657 0.0561 230.01)"
           },
-          "lichtblauw-400": {
+          "400": {
             "$type": "color",
-            "$value": "#BCDFF0"
+            "$value": "oklch(0.8088 0.0731 230.01)",
+            "$description": "Basiskleur Rijkshuisstijl (#8FCAE7)"
           },
-          "lichtblauw-500": {
+          "500": {
             "$type": "color",
-            "$value": "#ABD7ED"
+            "$value": "oklch(0.5351 0.0548 230.01)"
           },
-          "lichtblauw-600": {
+          "600": {
             "$type": "color",
-            "$value": "#8FCAE7"
+            "$value": "oklch(0.45 0.0485 230.01)"
           },
-          "lichtblauw-700": {
+          "700": {
             "$type": "color",
-            "$value": "#7AACC4"
+            "$value": "oklch(0.3644 0.0418 230.01)"
           },
-          "lichtblauw-800": {
+          "800": {
             "$type": "color",
-            "$value": "#648DA2"
-          },
-          "lichtblauw-900": {
-            "$type": "color",
-            "$value": "#4F6F7F"
+            "$value": "oklch(0.2659 0.0336 230.01)"
           }
         },
         "paars": {
-          "paars-50": {
+          "50": {
             "$type": "color",
-            "$value": "#F0ECF2"
+            "$value": "oklch(0.9841 0.0075 308.6)"
           },
-          "paars-100": {
+          "100": {
             "$type": "color",
-            "$value": "#E3DCE7"
+            "$value": "oklch(0.9686 0.0125 308.6)"
           },
-          "paars-200": {
+          "200": {
             "$type": "color",
-            "$value": "#C6B8CE"
+            "$value": "oklch(0.9312 0.0225 308.6)"
           },
-          "paars-300": {
+          "300": {
             "$type": "color",
-            "$value": "#A995B7"
+            "$value": "oklch(0.8734 0.0355 308.6)"
           },
-          "paars-400": {
+          "400": {
             "$type": "color",
-            "$value": "#8D729F"
+            "$value": "oklch(0.7593 0.0575 308.6)"
           },
-          "paars-500": {
+          "500": {
             "$type": "color",
-            "$value": "#714F87"
+            "$value": "oklch(0.3078 0.1269 308.6)",
+            "$description": "Basiskleur Rijkshuisstijl (#42145F)"
           },
-          "paars-600": {
+          "600": {
             "$type": "color",
-            "$value": "#42145F"
+            "$value": "oklch(0.2832 0.1197 308.6)"
           },
-          "paars-700": {
+          "700": {
             "$type": "color",
-            "$value": "#381151"
+            "$value": "oklch(0.2531 0.1107 308.6)"
           },
-          "paars-800": {
+          "800": {
             "$type": "color",
-            "$value": "#2E0E43"
-          },
-          "paars-900": {
-            "$type": "color",
-            "$value": "#240B34"
+            "$value": "oklch(0.2179 0.0997 308.6)"
           }
         },
         "violet": {
-          "violet-50": {
+          "50": {
             "$type": "color",
-            "$value": "#F8EBF2"
+            "$value": "oklch(0.9841 0.0086 355.91)"
           },
-          "violet-100": {
+          "100": {
             "$type": "color",
-            "$value": "#F2D9E7"
+            "$value": "oklch(0.9693 0.0167 355.91)"
           },
-          "violet-200": {
+          "200": {
             "$type": "color",
-            "$value": "#E5B2CF"
+            "$value": "oklch(0.934 0.0372 355.91)"
           },
-          "violet-300": {
+          "300": {
             "$type": "color",
-            "$value": "#D88CB7"
+            "$value": "oklch(0.8782 0.066 355.91)"
           },
-          "violet-400": {
+          "400": {
             "$type": "color",
-            "$value": "#CB66A0"
+            "$value": "oklch(0.7678 0.107 355.91)"
           },
-          "violet-500": {
+          "500": {
             "$type": "color",
-            "$value": "#BE4088"
+            "$value": "oklch(0.4791 0.1962 355.91)",
+            "$description": "Basiskleur Rijkshuisstijl (#A90061)"
           },
-          "violet-600": {
+          "600": {
             "$type": "color",
-            "$value": "#A90061"
+            "$value": "oklch(0.4204 0.1724 355.91)"
           },
-          "violet-700": {
+          "700": {
             "$type": "color",
-            "$value": "#900052"
+            "$value": "oklch(0.3564 0.1462 355.91)"
           },
-          "violet-800": {
+          "800": {
             "$type": "color",
-            "$value": "#760044"
-          },
-          "violet-900": {
-            "$type": "color",
-            "$value": "#5D0035"
+            "$value": "oklch(0.2845 0.117 355.91)"
           }
         },
         "robijnrood": {
-          "robijnrood-50": {
+          "50": {
             "$type": "color",
-            "$value": "#FBEBF2"
+            "$value": "oklch(0.9838 0.0082 5.2)"
           },
-          "robijnrood-100": {
+          "100": {
             "$type": "color",
-            "$value": "#F7D9E7"
+            "$value": "oklch(0.9688 0.016 5.2)"
           },
-          "robijnrood-200": {
+          "200": {
             "$type": "color",
-            "$value": "#EFB2CE"
+            "$value": "oklch(0.9348 0.0344 5.2)"
           },
-          "robijnrood-300": {
+          "300": {
             "$type": "color",
-            "$value": "#E78CB6"
+            "$value": "oklch(0.8793 0.0671 5.2)"
           },
-          "robijnrood-400": {
+          "400": {
             "$type": "color",
-            "$value": "#DF669D"
+            "$value": "oklch(0.7693 0.129 5.2)"
           },
-          "robijnrood-500": {
+          "500": {
             "$type": "color",
-            "$value": "#D74085"
+            "$value": "oklch(0.5394 0.2167 5.2)",
+            "$description": "Basiskleur Rijkshuisstijl (#CA005D)"
           },
-          "robijnrood-600": {
+          "600": {
             "$type": "color",
-            "$value": "#CA005D"
+            "$value": "oklch(0.4593 0.1847 5.2)"
           },
-          "robijnrood-700": {
+          "700": {
             "$type": "color",
-            "$value": "#AC004F"
+            "$value": "oklch(0.3779 0.152 5.2)"
           },
-          "robijnrood-800": {
+          "800": {
             "$type": "color",
-            "$value": "#8D0041"
-          },
-          "robijnrood-900": {
-            "$type": "color",
-            "$value": "#6F0033"
+            "$value": "oklch(0.2829 0.1141 5.2)"
           }
         },
         "roze": {
-          "roze-50": {
+          "50": {
             "$type": "color",
-            "$value": "#FEF6FB"
+            "$value": "oklch(0.9846 0.0097 342.44)"
           },
-          "roze-100": {
+          "100": {
             "$type": "color",
-            "$value": "#FDEFF8"
+            "$value": "oklch(0.9703 0.0189 342.44)"
           },
-          "roze-200": {
+          "200": {
             "$type": "color",
-            "$value": "#FBDEF0"
+            "$value": "oklch(0.9343 0.0432 342.44)"
           },
-          "roze-300": {
+          "300": {
             "$type": "color",
-            "$value": "#F8CEE8"
+            "$value": "oklch(0.8803 0.0827 342.44)"
           },
-          "roze-400": {
+          "400": {
             "$type": "color",
-            "$value": "#F6BDE1"
+            "$value": "oklch(0.7749 0.1339 342.44)",
+            "$description": "Basiskleur Rijkshuisstijl (#F092CD)"
           },
-          "roze-500": {
+          "500": {
             "$type": "color",
-            "$value": "#F4ADD9"
+            "$value": "oklch(0.5514 0.1055 342.44)"
           },
-          "roze-600": {
+          "600": {
             "$type": "color",
-            "$value": "#F092CD"
+            "$value": "oklch(0.4648 0.0936 342.44)"
           },
-          "roze-700": {
+          "700": {
             "$type": "color",
-            "$value": "#CC7CAE"
+            "$value": "oklch(0.3781 0.081 342.44)"
           },
-          "roze-800": {
+          "800": {
             "$type": "color",
-            "$value": "#A86690"
-          },
-          "roze-900": {
-            "$type": "color",
-            "$value": "#845071"
+            "$value": "oklch(0.2781 0.0653 342.44)"
           }
         },
         "rood": {
-          "rood-50": {
+          "50": {
             "$type": "color",
-            "$value": "#FCEEED"
+            "$value": "oklch(0.9831 0.0083 29.54)"
           },
-          "rood-100": {
+          "100": {
             "$type": "color",
-            "$value": "#F9DFDD"
+            "$value": "oklch(0.9696 0.015 29.54)"
           },
-          "rood-200": {
+          "200": {
             "$type": "color",
-            "$value": "#F2BFBB"
+            "$value": "oklch(0.934 0.0335 29.54)"
           },
-          "rood-300": {
+          "300": {
             "$type": "color",
-            "$value": "#EC9F99"
+            "$value": "oklch(0.8779 0.0651 29.54)"
           },
-          "rood-400": {
+          "400": {
             "$type": "color",
-            "$value": "#E67F78"
+            "$value": "oklch(0.7684 0.1293 29.54)"
           },
-          "rood-500": {
+          "500": {
             "$type": "color",
-            "$value": "#DF6056"
+            "$value": "oklch(0.5671 0.2067 29.54)",
+            "$description": "Basiskleur Rijkshuisstijl (#D52B1E)"
           },
-          "rood-600": {
+          "600": {
             "$type": "color",
-            "$value": "#D52B1E"
+            "$value": "oklch(0.4776 0.1833 29.54)"
           },
-          "rood-700": {
+          "700": {
             "$type": "color",
-            "$value": "#B5251A"
+            "$value": "oklch(0.3891 0.1586 29.54)"
           },
-          "rood-800": {
+          "800": {
             "$type": "color",
-            "$value": "#951E15"
-          },
-          "rood-900": {
-            "$type": "color",
-            "$value": "#751811"
+            "$value": "oklch(0.2837 0.1161 29.54)"
           }
         },
         "oranje": {
-          "oranje-50": {
+          "50": {
             "$type": "color",
-            "$value": "#FDF4EC"
+            "$value": "oklch(0.9846 0.0087 52.91)"
           },
-          "oranje-100": {
+          "100": {
             "$type": "color",
-            "$value": "#FBEAD9"
+            "$value": "oklch(0.9681 0.0181 52.91)"
           },
-          "oranje-200": {
+          "200": {
             "$type": "color",
-            "$value": "#F6D4B2"
+            "$value": "oklch(0.9332 0.0389 52.91)"
           },
-          "oranje-300": {
+          "300": {
             "$type": "color",
-            "$value": "#F1BE8C"
+            "$value": "oklch(0.8767 0.0751 52.91)"
           },
-          "oranje-400": {
+          "400": {
             "$type": "color",
-            "$value": "#EDA966"
+            "$value": "oklch(0.6656 0.1691 52.91)",
+            "$description": "Basiskleur Rijkshuisstijl (#E17000)"
           },
-          "oranje-500": {
+          "500": {
             "$type": "color",
-            "$value": "#E89440"
+            "$value": "oklch(0.5504 0.14 52.91)"
           },
-          "oranje-600": {
+          "600": {
             "$type": "color",
-            "$value": "#E17000"
+            "$value": "oklch(0.4645 0.1182 52.91)"
           },
-          "oranje-700": {
+          "700": {
             "$type": "color",
-            "$value": "#BF5F00"
+            "$value": "oklch(0.3754 0.0957 52.91)"
           },
-          "oranje-800": {
+          "800": {
             "$type": "color",
-            "$value": "#9E4E00"
-          },
-          "oranje-900": {
-            "$type": "color",
-            "$value": "#7C3E00"
+            "$value": "oklch(0.2745 0.0702 52.91)"
           }
         },
         "donkergeel": {
-          "donkergeel-50": {
+          "50": {
             "$type": "color",
-            "$value": "#FFF9EC"
+            "$value": "oklch(0.9829 0.015 79)"
           },
-          "donkergeel-100": {
+          "100": {
             "$type": "color",
-            "$value": "#FEF4DB"
+            "$value": "oklch(0.9673 0.0289 79)"
           },
-          "donkergeel-200": {
+          "200": {
             "$type": "color",
-            "$value": "#FEE9B7"
+            "$value": "oklch(0.9318 0.0614 79)"
           },
-          "donkergeel-300": {
+          "300": {
             "$type": "color",
-            "$value": "#FDDE94"
+            "$value": "oklch(0.874 0.117 79)"
           },
-          "donkergeel-400": {
+          "400": {
             "$type": "color",
-            "$value": "#FDD370"
+            "$value": "oklch(0.8237 0.1685 79)",
+            "$description": "Basiskleur Rijkshuisstijl (#FFB612)"
           },
-          "donkergeel-500": {
+          "500": {
             "$type": "color",
-            "$value": "#FDC84D"
+            "$value": "oklch(0.5408 0.1125 79)"
           },
-          "donkergeel-600": {
+          "600": {
             "$type": "color",
-            "$value": "#FFB612"
+            "$value": "oklch(0.4564 0.095 79)"
           },
-          "donkergeel-700": {
+          "700": {
             "$type": "color",
-            "$value": "#D99B0F"
+            "$value": "oklch(0.3707 0.0772 79)"
           },
-          "donkergeel-800": {
+          "800": {
             "$type": "color",
-            "$value": "#B37F0D"
-          },
-          "donkergeel-900": {
-            "$type": "color",
-            "$value": "#8C640A"
+            "$value": "oklch(0.2702 0.0565 79)"
           }
         },
         "geel": {
-          "geel-50": {
+          "50": {
             "$type": "color",
-            "$value": "#FFFDEE"
+            "$value": "oklch(0.9899 0.0252 101.29)"
           },
-          "geel-100": {
+          "100": {
             "$type": "color",
-            "$value": "#FEFBDD"
+            "$value": "oklch(0.981 0.0466 101.29)"
           },
-          "geel-200": {
+          "200": {
             "$type": "color",
-            "$value": "#FDF6BC"
+            "$value": "oklch(0.9611 0.0917 101.29)"
           },
-          "geel-300": {
+          "300": {
             "$type": "color",
-            "$value": "#FCF199"
+            "$value": "oklch(0.929 0.1439 101.29)"
           },
-          "geel-400": {
+          "400": {
             "$type": "color",
-            "$value": "#FBED78"
+            "$value": "oklch(0.9018 0.1837 101.29)",
+            "$description": "Basiskleur Rijkshuisstijl (#F9E11E)"
           },
-          "geel-500": {
+          "500": {
             "$type": "color",
-            "$value": "#FAE856"
+            "$value": "oklch(0.5356 0.1119 101.29)"
           },
-          "geel-600": {
+          "600": {
             "$type": "color",
-            "$value": "#F9E11E"
+            "$value": "oklch(0.4511 0.0944 101.29)"
           },
-          "geel-700": {
+          "700": {
             "$type": "color",
-            "$value": "#D4C01C"
+            "$value": "oklch(0.3665 0.0767 101.29)"
           },
-          "geel-800": {
+          "800": {
             "$type": "color",
-            "$value": "#AFA01A"
-          },
-          "geel-900": {
-            "$type": "color",
-            "$value": "#8A7F19"
+            "$value": "oklch(0.2684 0.0565 101.29)"
           }
         },
         "donkerbruin": {
-          "donkerbruin-50": {
+          "50": {
             "$type": "color",
-            "$value": "#F3EFEE"
+            "$value": "oklch(0.9838 0.0051 34.12)"
           },
-          "donkerbruin-100": {
+          "100": {
             "$type": "color",
-            "$value": "#E8E0DF"
+            "$value": "oklch(0.968 0.0085 34.12)"
           },
-          "donkerbruin-200": {
+          "200": {
             "$type": "color",
-            "$value": "#D1C1BD"
+            "$value": "oklch(0.9308 0.0151 34.12)"
           },
-          "donkerbruin-300": {
+          "300": {
             "$type": "color",
-            "$value": "#BAA39D"
+            "$value": "oklch(0.8735 0.0238 34.12)"
           },
-          "donkerbruin-400": {
+          "400": {
             "$type": "color",
-            "$value": "#A3847D"
+            "$value": "oklch(0.7573 0.0388 34.12)"
           },
-          "donkerbruin-500": {
+          "500": {
             "$type": "color",
-            "$value": "#8D665D"
+            "$value": "oklch(0.3863 0.0777 34.12)",
+            "$description": "Basiskleur Rijkshuisstijl (#673327)"
           },
-          "donkerbruin-600": {
+          "600": {
             "$type": "color",
-            "$value": "#673327"
+            "$value": "oklch(0.3529 0.0729 34.12)"
           },
-          "donkerbruin-700": {
+          "700": {
             "$type": "color",
-            "$value": "#582B21"
+            "$value": "oklch(0.3162 0.0675 34.12)"
           },
-          "donkerbruin-800": {
+          "800": {
             "$type": "color",
-            "$value": "#48241B"
-          },
-          "donkerbruin-900": {
-            "$type": "color",
-            "$value": "#391C15"
+            "$value": "oklch(0.2765 0.0615 34.12)"
           }
         },
         "bruin": {
-          "bruin-50": {
+          "50": {
             "$type": "color",
-            "$value": "#F6F4EB"
+            "$value": "oklch(0.9837 0.0097 86.37)"
           },
-          "bruin-100": {
+          "100": {
             "$type": "color",
-            "$value": "#EFEADA"
+            "$value": "oklch(0.9666 0.0166 86.37)"
           },
-          "bruin-200": {
+          "200": {
             "$type": "color",
-            "$value": "#DFD4B5"
+            "$value": "oklch(0.9299 0.029 86.37)"
           },
-          "bruin-300": {
+          "300": {
             "$type": "color",
-            "$value": "#CFBF90"
+            "$value": "oklch(0.8696 0.0462 86.37)"
           },
-          "bruin-400": {
+          "400": {
             "$type": "color",
-            "$value": "#BFA96C"
+            "$value": "oklch(0.7541 0.0744 86.37)"
           },
-          "bruin-500": {
+          "500": {
             "$type": "color",
-            "$value": "#AF9447"
+            "$value": "oklch(0.5679 0.1135 86.37)",
+            "$description": "Basiskleur Rijkshuisstijl (#94710A)"
           },
-          "bruin-600": {
+          "600": {
             "$type": "color",
-            "$value": "#94710A"
+            "$value": "oklch(0.4731 0.0969 86.37)"
           },
-          "bruin-700": {
+          "700": {
             "$type": "color",
-            "$value": "#7E6009"
+            "$value": "oklch(0.3792 0.0778 86.37)"
           },
-          "bruin-800": {
+          "800": {
             "$type": "color",
-            "$value": "#684F07"
-          },
-          "bruin-900": {
-            "$type": "color",
-            "$value": "#513E06"
+            "$value": "oklch(0.2707 0.0558 86.37)"
           }
         },
         "donkergroen": {
-          "donkergroen-50": {
+          "50": {
             "$type": "color",
-            "$value": "#EEF2EF"
+            "$value": "oklch(0.9829 0.0056 152.03)"
           },
-          "donkergroen-100": {
+          "100": {
             "$type": "color",
-            "$value": "#DEE6E1"
+            "$value": "oklch(0.9655 0.0095 152.03)"
           },
-          "donkergroen-200": {
+          "200": {
             "$type": "color",
-            "$value": "#BDCDC2"
+            "$value": "oklch(0.9279 0.0164 152.03)"
           },
-          "donkergroen-300": {
+          "300": {
             "$type": "color",
-            "$value": "#9DB4A4"
+            "$value": "oklch(0.867 0.026 152.03)"
           },
-          "donkergroen-400": {
+          "400": {
             "$type": "color",
-            "$value": "#7D9B87"
+            "$value": "oklch(0.7483 0.042 152.03)"
           },
-          "donkergroen-500": {
+          "500": {
             "$type": "color",
-            "$value": "#5D8269"
+            "$value": "oklch(0.4194 0.0786 152.03)",
+            "$description": "Basiskleur Rijkshuisstijl (#275937)"
           },
-          "donkergroen-600": {
+          "600": {
             "$type": "color",
-            "$value": "#275937"
+            "$value": "oklch(0.3703 0.072 152.03)"
           },
-          "donkergroen-700": {
+          "700": {
             "$type": "color",
-            "$value": "#214C2F"
+            "$value": "oklch(0.3214 0.0652 152.03)"
           },
-          "donkergroen-800": {
+          "800": {
             "$type": "color",
-            "$value": "#1B3E27"
-          },
-          "donkergroen-900": {
-            "$type": "color",
-            "$value": "#15311E"
+            "$value": "oklch(0.2635 0.0568 152.03)"
           }
         },
         "groen": {
-          "groen-50": {
+          "50": {
             "$type": "color",
-            "$value": "#EFF5EC"
+            "$value": "oklch(0.9812 0.0153 137.86)"
           },
-          "groen-100": {
+          "100": {
             "$type": "color",
-            "$value": "#E1EDDA"
+            "$value": "oklch(0.9642 0.0249 137.86)"
           },
-          "groen-200": {
+          "200": {
             "$type": "color",
-            "$value": "#C3DBB5"
+            "$value": "oklch(0.9246 0.0435 137.86)"
           },
-          "groen-300": {
+          "300": {
             "$type": "color",
-            "$value": "#A5C991"
+            "$value": "oklch(0.8643 0.0675 137.86)"
           },
-          "groen-400": {
+          "400": {
             "$type": "color",
-            "$value": "#88B76D"
+            "$value": "oklch(0.7441 0.1087 137.86)"
           },
-          "groen-500": {
+          "500": {
             "$type": "color",
-            "$value": "#6AA549"
+            "$value": "oklch(0.5524 0.1653 137.86)",
+            "$description": "Basiskleur Rijkshuisstijl (#39870C)"
           },
-          "groen-600": {
+          "600": {
             "$type": "color",
-            "$value": "#347600"
+            "$value": "oklch(0.4587 0.1415 137.86)"
           },
-          "groen-700": {
+          "700": {
             "$type": "color",
-            "$value": "#30730A"
+            "$value": "oklch(0.3664 0.1132 137.86)"
           },
-          "groen-800": {
+          "800": {
             "$type": "color",
-            "$value": "#285F08"
-          },
-          "groen-900": {
-            "$type": "color",
-            "$value": "#1F4A07"
+            "$value": "oklch(0.2607 0.0809 137.86)"
           }
         },
         "mosgroen": {
-          "mosgroen-50": {
+          "50": {
             "$type": "color",
-            "$value": "#F4F4EB"
+            "$value": "oklch(0.9835 0.0106 112.04)"
           },
-          "mosgroen-100": {
+          "100": {
             "$type": "color",
-            "$value": "#EBEBD9"
+            "$value": "oklch(0.9668 0.0179 112.04)"
           },
-          "mosgroen-200": {
+          "200": {
             "$type": "color",
-            "$value": "#D6D7B2"
+            "$value": "oklch(0.9271 0.0323 112.04)"
           },
-          "mosgroen-300": {
+          "300": {
             "$type": "color",
-            "$value": "#C1C38C"
+            "$value": "oklch(0.8681 0.0503 112.04)"
           },
-          "mosgroen-400": {
+          "400": {
             "$type": "color",
-            "$value": "#ADAF66"
+            "$value": "oklch(0.7499 0.0813 112.04)"
           },
-          "mosgroen-500": {
+          "500": {
             "$type": "color",
-            "$value": "#999C40"
+            "$value": "oklch(0.5606 0.1241 112.04)",
+            "$description": "Basiskleur Rijkshuisstijl (#777B00)"
           },
-          "mosgroen-600": {
+          "600": {
             "$type": "color",
-            "$value": "#777B00"
+            "$value": "oklch(0.4686 0.1039 112.04)"
           },
-          "mosgroen-700": {
+          "700": {
             "$type": "color",
-            "$value": "#656900"
+            "$value": "oklch(0.3737 0.083 112.04)"
           },
-          "mosgroen-800": {
+          "800": {
             "$type": "color",
-            "$value": "#535600"
-          },
-          "mosgroen-900": {
-            "$type": "color",
-            "$value": "#414400"
+            "$value": "oklch(0.2682 0.0598 112.04)"
           }
         },
         "mintgroen": {
-          "mintgroen-50": {
+          "50": {
             "$type": "color",
-            "$value": "#F4FBF9"
+            "$value": "oklch(0.98 0.0173 171.97)"
           },
-          "mintgroen-100": {
+          "100": {
             "$type": "color",
-            "$value": "#EAF8F4"
+            "$value": "oklch(0.9643 0.0267 171.97)"
           },
-          "mintgroen-200": {
+          "200": {
             "$type": "color",
-            "$value": "#D5F1E9"
+            "$value": "oklch(0.9231 0.0475 171.97)"
           },
-          "mintgroen-300": {
+          "300": {
             "$type": "color",
-            "$value": "#C1EBDE"
+            "$value": "oklch(0.8602 0.0743 171.97)"
           },
-          "mintgroen-400": {
+          "400": {
             "$type": "color",
-            "$value": "#ACE4D3"
+            "$value": "oklch(0.7986 0.0978 171.97)",
+            "$description": "Basiskleur Rijkshuisstijl (#76D2B6)"
           },
-          "mintgroen-500": {
+          "500": {
             "$type": "color",
-            "$value": "#98DDC8"
+            "$value": "oklch(0.5295 0.0734 171.97)"
           },
-          "mintgroen-600": {
+          "600": {
             "$type": "color",
-            "$value": "#76D2B6"
+            "$value": "oklch(0.4448 0.0649 171.97)"
           },
-          "mintgroen-700": {
+          "700": {
             "$type": "color",
-            "$value": "#64B39B"
+            "$value": "oklch(0.3597 0.056 171.97)"
           },
-          "mintgroen-800": {
+          "800": {
             "$type": "color",
-            "$value": "#53937F"
-          },
-          "mintgroen-900": {
-            "$type": "color",
-            "$value": "#417464"
+            "$value": "oklch(0.2623 0.0449 171.97)"
           }
         }
       },
