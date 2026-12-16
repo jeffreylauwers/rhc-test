@@ -2,806 +2,878 @@
   "brand": {
     "rhc": {
       "color": {
-        "neutrals": {
-          "neutral-50": {
-            "$type": "color",
-            "$value": "#F8FAFC"
-          },
-          "neutral-100": {
+        "wit": {
+          "$type": "color",
+          "$value": "#FFFFFF"
+        },
+        "cool-gray": {
+          "100": {
             "$type": "color",
             "$value": "#F1F5F9"
           },
-          "neutral-200": {
+          "200": {
             "$type": "color",
             "$value": "#E2E8F0"
           },
-          "neutral-300": {
+          "300": {
             "$type": "color",
             "$value": "#CBD5E1"
           },
-          "neutral-400": {
+          "400": {
             "$type": "color",
             "$value": "#94A3B8"
           },
-          "neutral-500": {
+          "500": {
             "$type": "color",
             "$value": "#64748B"
           },
-          "neutral-600": {
+          "600": {
             "$type": "color",
             "$value": "#475569"
           },
-          "neutral-700": {
+          "700": {
             "$type": "color",
             "$value": "#334155"
           },
-          "neutral-800": {
+          "800": {
             "$type": "color",
             "$value": "#1E293B"
           },
-          "neutral-900": {
+          "900": {
             "$type": "color",
             "$value": "#0F172A"
           },
-          "white": {
+          "050": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "#F8FAFC"
           }
         },
         "lintblauw": {
-          "lintblauw-50": {
-            "$type": "color",
-            "$value": "#ECF0F4"
-          },
-          "lintblauw-100": {
-            "$type": "color",
-            "$value": "#DCE3EA"
-          },
-          "lintblauw-200": {
-            "$type": "color",
-            "$value": "#B8C6D5"
-          },
-          "lintblauw-300": {
-            "$type": "color",
-            "$value": "#95A9C0"
-          },
-          "lintblauw-400": {
-            "$type": "color",
-            "$value": "#738EAB"
-          },
-          "lintblauw-500": {
-            "$type": "color",
-            "$value": "#4F7196"
-          },
-          "lintblauw-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#154273"
           },
-          "lintblauw-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#123862"
+            "$value": "#DCE3EA"
           },
-          "lintblauw-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#0F2E51"
+            "$value": "#B8C6D5"
           },
-          "lintblauw-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#0C243F"
+            "$value": "#95A9C0"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#738EAB"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#4F7196"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#08162A"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#0A1F39"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#0D2747"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#103056"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#123964"
           }
         },
         "hemelblauw": {
-          "hemelblauw-50": {
-            "$type": "color",
-            "$value": "#EBF4FB"
-          },
-          "hemelblauw-100": {
-            "$type": "color",
-            "$value": "#D9EBF7"
-          },
-          "hemelblauw-200": {
-            "$type": "color",
-            "$value": "#B2D7EE"
-          },
-          "hemelblauw-300": {
-            "$type": "color",
-            "$value": "#8CC3E6"
-          },
-          "hemelblauw-400": {
-            "$type": "color",
-            "$value": "#66AFDD"
-          },
-          "hemelblauw-500": {
-            "$type": "color",
-            "$value": "#409CD5"
-          },
-          "hemelblauw-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#007BC7"
           },
-          "hemelblauw-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#0069A9"
+            "$value": "#D9EBF7"
           },
-          "hemelblauw-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#00568B"
+            "$value": "#B3D7EE"
           },
-          "hemelblauw-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#00446D"
+            "$value": "#8CC3E6"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#66AFDD"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#409CD5"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#02243F"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#02355A"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#014776"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#015891"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#006AAC"
           }
         },
         "donkerblauw": {
-          "donkerblauw-50": {
-            "$type": "color",
-            "$value": "#EBF3F7"
-          },
-          "donkerblauw-100": {
-            "$type": "color",
-            "$value": "#D9E8F0"
-          },
-          "donkerblauw-200": {
-            "$type": "color",
-            "$value": "#B2D1E1"
-          },
-          "donkerblauw-300": {
-            "$type": "color",
-            "$value": "#8CBBD2"
-          },
-          "donkerblauw-400": {
-            "$type": "color",
-            "$value": "#66A4C3"
-          },
-          "donkerblauw-500": {
-            "$type": "color",
-            "$value": "#408EB4"
-          },
-          "donkerblauw-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#01689B"
           },
-          "donkerblauw-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#015884"
+            "$value": "#D9E8F0"
           },
-          "donkerblauw-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#01496D"
+            "$value": "#B3D2E1"
           },
-          "donkerblauw-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#013955"
+            "$value": "#8DBBD2"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#67A4C3"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#418EB4"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#031F34"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#022E49"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#023C5D"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#024B72"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#015986"
           }
         },
         "lichtblauw": {
-          "lichtblauw-50": {
-            "$type": "color",
-            "$value": "#F6FBFD"
-          },
-          "lichtblauw-100": {
-            "$type": "color",
-            "$value": "#EEF7FC"
-          },
-          "lichtblauw-200": {
-            "$type": "color",
-            "$value": "#DDEFF8"
-          },
-          "lichtblauw-300": {
-            "$type": "color",
-            "$value": "#CCE7F4"
-          },
-          "lichtblauw-400": {
-            "$type": "color",
-            "$value": "#BCDFF0"
-          },
-          "lichtblauw-500": {
-            "$type": "color",
-            "$value": "#ABD7ED"
-          },
-          "lichtblauw-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#8FCAE7"
           },
-          "lichtblauw-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#7AACC4"
+            "$value": "#EEF7FB"
           },
-          "lichtblauw-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#648DA2"
+            "$value": "#DDEFF8"
           },
-          "lichtblauw-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#4F6F7F"
+            "$value": "#CCE7F4"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#BCDFF0"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#ABD7ED"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#263847"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#3B5567"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#507287"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#658FA7"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#7AADC7"
           }
         },
         "paars": {
-          "paars-50": {
-            "$type": "color",
-            "$value": "#F0ECF2"
-          },
-          "paars-100": {
-            "$type": "color",
-            "$value": "#E3DCE7"
-          },
-          "paars-200": {
-            "$type": "color",
-            "$value": "#C6B8CE"
-          },
-          "paars-300": {
-            "$type": "color",
-            "$value": "#A995B7"
-          },
-          "paars-400": {
-            "$type": "color",
-            "$value": "#8D729F"
-          },
-          "paars-500": {
-            "$type": "color",
-            "$value": "#714F87"
-          },
-          "paars-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#42145F"
           },
-          "paars-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#381151"
+            "$value": "#E3DCE7"
           },
-          "paars-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#2E0E43"
+            "$value": "#C6B8CF"
           },
-          "paars-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#240B34"
+            "$value": "#AA95B7"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#8E729F"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#714F87"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#130A25"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#1C0C31"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#260E3C"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#2F1048"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#391253"
           }
         },
         "violet": {
-          "violet-50": {
-            "$type": "color",
-            "$value": "#F8EBF2"
-          },
-          "violet-100": {
-            "$type": "color",
-            "$value": "#F2D9E7"
-          },
-          "violet-200": {
-            "$type": "color",
-            "$value": "#E5B2CF"
-          },
-          "violet-300": {
-            "$type": "color",
-            "$value": "#D88CB7"
-          },
-          "violet-400": {
-            "$type": "color",
-            "$value": "#CB66A0"
-          },
-          "violet-500": {
-            "$type": "color",
-            "$value": "#BE4088"
-          },
-          "violet-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#A90061"
           },
-          "violet-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#900052"
+            "$value": "#F2D9E7"
           },
-          "violet-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#760044"
+            "$value": "#E5B2D0"
           },
-          "violet-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#5D0035"
+            "$value": "#D88CB8"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#CB66A0"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#BF4088"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#2D0526"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#450432"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#5E033D"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#770249"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#900155"
           }
         },
         "robijnrood": {
-          "robijnrood-50": {
-            "$type": "color",
-            "$value": "#FBEBF2"
-          },
-          "robijnrood-100": {
-            "$type": "color",
-            "$value": "#F7D9E7"
-          },
-          "robijnrood-200": {
-            "$type": "color",
-            "$value": "#EFB2CE"
-          },
-          "robijnrood-300": {
-            "$type": "color",
-            "$value": "#E78CB6"
-          },
-          "robijnrood-400": {
-            "$type": "color",
-            "$value": "#DF669D"
-          },
-          "robijnrood-500": {
-            "$type": "color",
-            "$value": "#D74085"
-          },
-          "robijnrood-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#CA005D"
           },
-          "robijnrood-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#AC004F"
+            "$value": "#F7D9E7"
           },
-          "robijnrood-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#8D0041"
+            "$value": "#EFB2CE"
           },
-          "robijnrood-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#6F0033"
+            "$value": "#E78CB6"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#DF669E"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#D74085"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#350525"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#530430"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#70033B"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#8E0247"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#AC0152"
           }
         },
         "roze": {
-          "roze-50": {
-            "$type": "color",
-            "$value": "#FEF6FB"
-          },
-          "roze-100": {
-            "$type": "color",
-            "$value": "#FDEFF8"
-          },
-          "roze-200": {
-            "$type": "color",
-            "$value": "#FBDEF0"
-          },
-          "roze-300": {
-            "$type": "color",
-            "$value": "#F8CEE8"
-          },
-          "roze-400": {
-            "$type": "color",
-            "$value": "#F6BDE1"
-          },
-          "roze-500": {
-            "$type": "color",
-            "$value": "#F4ADD9"
-          },
-          "roze-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#F092CD"
           },
-          "roze-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#CC7CAE"
+            "$value": "#FDEFF8"
           },
-          "roze-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#A86690"
+            "$value": "#FBDEF0"
           },
-          "roze-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#845071"
+            "$value": "#F8CEE9"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#F6BEE1"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#F4ADD9"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#3E2A41"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#623F5D"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#855379"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#A96895"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#CC7DB1"
           }
         },
         "rood": {
-          "rood-50": {
-            "$type": "color",
-            "$value": "#FCEEED"
-          },
-          "rood-100": {
-            "$type": "color",
-            "$value": "#F9DFDD"
-          },
-          "rood-200": {
-            "$type": "color",
-            "$value": "#F2BFBB"
-          },
-          "rood-300": {
-            "$type": "color",
-            "$value": "#EC9F99"
-          },
-          "rood-400": {
-            "$type": "color",
-            "$value": "#E67F78"
-          },
-          "rood-500": {
-            "$type": "color",
-            "$value": "#DF6056"
-          },
-          "rood-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#D52B1E"
           },
-          "rood-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#B5251A"
+            "$value": "#F9DFDD"
           },
-          "rood-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#951E15"
+            "$value": "#F2BFBC"
           },
-          "rood-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#751811"
+            "$value": "#EC9F99"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#E67F78"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#DF6056"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#381015"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#571517"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#771B19"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#96201A"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#B6261C"
           }
         },
         "oranje": {
-          "oranje-50": {
-            "$type": "color",
-            "$value": "#FDF4EC"
-          },
-          "oranje-100": {
-            "$type": "color",
-            "$value": "#FBEAD9"
-          },
-          "oranje-200": {
-            "$type": "color",
-            "$value": "#F6D4B2"
-          },
-          "oranje-300": {
-            "$type": "color",
-            "$value": "#F1BE8C"
-          },
-          "oranje-400": {
-            "$type": "color",
-            "$value": "#EDA966"
-          },
-          "oranje-500": {
-            "$type": "color",
-            "$value": "#E89440"
-          },
-          "oranje-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#E17000"
           },
-          "oranje-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#BF5F00"
+            "$value": "#FBEAD9"
           },
-          "oranje-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#9E4E00"
+            "$value": "#F6D4B3"
           },
-          "oranje-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#7C3E00"
+            "$value": "#F1BE8C"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#EDA966"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#E89440"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#3B210E"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#5C310B"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#7D4108"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#9E5105"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#C06003"
           }
         },
         "donkergeel": {
-          "donkergeel-50": {
-            "$type": "color",
-            "$value": "#FFF9EC"
-          },
-          "donkergeel-100": {
-            "$type": "color",
-            "$value": "#FEF4DB"
-          },
-          "donkergeel-200": {
-            "$type": "color",
-            "$value": "#FEE9B7"
-          },
-          "donkergeel-300": {
-            "$type": "color",
-            "$value": "#FDDE94"
-          },
-          "donkergeel-400": {
-            "$type": "color",
-            "$value": "#FDD370"
-          },
-          "donkergeel-500": {
-            "$type": "color",
-            "$value": "#FDC84D"
-          },
-          "donkergeel-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#FFB612"
           },
-          "donkergeel-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#D99B0F"
+            "$value": "#FFF4DB"
           },
-          "donkergeel-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#B37F0D"
+            "$value": "#FFE9B8"
           },
-          "donkergeel-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#8C640A"
+            "$value": "#FDDE94"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#FDD370"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#FDC84D"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#423312"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#684D12"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#8E6712"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#B38112"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#D99C12"
           }
         },
         "geel": {
-          "geel-50": {
-            "$type": "color",
-            "$value": "#FFFDEE"
-          },
-          "geel-100": {
-            "$type": "color",
-            "$value": "#FEFBDD"
-          },
-          "geel-200": {
-            "$type": "color",
-            "$value": "#FDF6BC"
-          },
-          "geel-300": {
-            "$type": "color",
-            "$value": "#FCF199"
-          },
-          "geel-400": {
-            "$type": "color",
-            "$value": "#FBED78"
-          },
-          "geel-500": {
-            "$type": "color",
-            "$value": "#FAE856"
-          },
-          "geel-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#F9E11E"
           },
-          "geel-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#D4C01C"
+            "$value": "#FEFBDD"
           },
-          "geel-800": {
+          "tint-2": {
+            "$type": "color",
+            "$value": "#FDF6BC"
+          },
+          "tint-3": {
+            "$type": "color",
+            "$value": "#FCF199"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#FBED78"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#FAE856"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#413E15"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#655E17"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#8A7F19"
+          },
+          "schaduwtint-4": {
             "$type": "color",
             "$value": "#AFA01A"
           },
-          "geel-900": {
+          "schaduwtint-5": {
             "$type": "color",
-            "$value": "#8A7F19"
+            "$value": "#D4C01C"
           }
         },
         "donkerbruin": {
-          "donkerbruin-50": {
-            "$type": "color",
-            "$value": "#F3EFEE"
-          },
-          "donkerbruin-100": {
-            "$type": "color",
-            "$value": "#E8E0DF"
-          },
-          "donkerbruin-200": {
-            "$type": "color",
-            "$value": "#D1C1BD"
-          },
-          "donkerbruin-300": {
-            "$type": "color",
-            "$value": "#BAA39D"
-          },
-          "donkerbruin-400": {
-            "$type": "color",
-            "$value": "#A3847D"
-          },
-          "donkerbruin-500": {
-            "$type": "color",
-            "$value": "#8D665D"
-          },
-          "donkerbruin-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#673327"
           },
-          "donkerbruin-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#582B21"
+            "$value": "#E8E0DF"
           },
-          "donkerbruin-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#48241B"
+            "$value": "#D1C2BE"
           },
-          "donkerbruin-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#391C15"
+            "$value": "#BBA39E"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#A4857D"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#8D665D"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#1C1217"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#2B191A"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#3A1F1E"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#492621"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#582C24"
           }
         },
         "bruin": {
-          "bruin-50": {
-            "$type": "color",
-            "$value": "#F6F4EB"
-          },
-          "bruin-100": {
-            "$type": "color",
-            "$value": "#EFEADA"
-          },
-          "bruin-200": {
-            "$type": "color",
-            "$value": "#DFD4B5"
-          },
-          "bruin-300": {
-            "$type": "color",
-            "$value": "#CFBF90"
-          },
-          "bruin-400": {
-            "$type": "color",
-            "$value": "#BFA96C"
-          },
-          "bruin-500": {
-            "$type": "color",
-            "$value": "#AF9447"
-          },
-          "bruin-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#94710A"
           },
-          "bruin-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#7E6009"
+            "$value": "#EFEADA"
           },
-          "bruin-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#684F07"
+            "$value": "#DFD4B5"
           },
-          "bruin-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#513E06"
+            "$value": "#CFBF91"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#BFAA6C"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#AF9447"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#272210"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#3D310F"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#53410E"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#69510C"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#7E610B"
           }
         },
         "donkergroen": {
-          "donkergroen-50": {
-            "$type": "color",
-            "$value": "#EEF2EF"
-          },
-          "donkergroen-100": {
-            "$type": "color",
-            "$value": "#DEE6E1"
-          },
-          "donkergroen-200": {
-            "$type": "color",
-            "$value": "#BDCDC2"
-          },
-          "donkergroen-300": {
-            "$type": "color",
-            "$value": "#9DB4A4"
-          },
-          "donkergroen-400": {
-            "$type": "color",
-            "$value": "#7D9B87"
-          },
-          "donkergroen-500": {
-            "$type": "color",
-            "$value": "#5D8269"
-          },
-          "donkergroen-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#275937"
           },
-          "donkergroen-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#214C2F"
+            "$value": "#DFE6E1"
           },
-          "donkergroen-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#1B3E27"
+            "$value": "#BECDC3"
           },
-          "donkergroen-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#15311E"
+            "$value": "#9EB4A5"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#7D9B87"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#5D8269"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#0C1C1B"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#112821"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#173426"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#1C402C"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#224D31"
           }
         },
         "groen": {
-          "groen-50": {
+          "basiskleur": {
             "$type": "color",
-            "$value": "#EFF5EC"
+            "$value": "#39870C"
           },
-          "groen-100": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#E1EDDA"
+            "$value": "#E1EDDB"
           },
-          "groen-200": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#C3DBB5"
+            "$value": "#C4DBB6"
           },
-          "groen-300": {
+          "tint-3": {
             "$type": "color",
             "$value": "#A5C991"
           },
-          "groen-400": {
+          "tint-4": {
             "$type": "color",
             "$value": "#88B76D"
           },
-          "groen-500": {
+          "tint-5": {
             "$type": "color",
             "$value": "#6AA549"
           },
-          "groen-600": {
+          "schaduwtint-1": {
             "$type": "color",
-            "$value": "#347600"
+            "$value": "#112711"
           },
-          "groen-700": {
+          "schaduwtint-2": {
             "$type": "color",
-            "$value": "#30730A"
+            "$value": "#193A10"
           },
-          "groen-800": {
+          "schaduwtint-3": {
             "$type": "color",
-            "$value": "#285F08"
+            "$value": "#214D0F"
           },
-          "groen-900": {
+          "schaduwtint-4": {
             "$type": "color",
-            "$value": "#1F4A07"
+            "$value": "#29610E"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#31740D"
           }
         },
         "mosgroen": {
-          "mosgroen-50": {
-            "$type": "color",
-            "$value": "#F4F4EB"
-          },
-          "mosgroen-100": {
-            "$type": "color",
-            "$value": "#EBEBD9"
-          },
-          "mosgroen-200": {
-            "$type": "color",
-            "$value": "#D6D7B2"
-          },
-          "mosgroen-300": {
-            "$type": "color",
-            "$value": "#C1C38C"
-          },
-          "mosgroen-400": {
-            "$type": "color",
-            "$value": "#ADAF66"
-          },
-          "mosgroen-500": {
-            "$type": "color",
-            "$value": "#999C40"
-          },
-          "mosgroen-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#777B00"
           },
-          "mosgroen-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#656900"
+            "$value": "#EBEBD9"
           },
-          "mosgroen-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#535600"
+            "$value": "#D6D7B2"
           },
-          "mosgroen-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#414400"
+            "$value": "#C2C48C"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#ADB066"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#999C40"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#20240E"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#31350B"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#434708"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#545805"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#666A03"
           }
         },
         "mintgroen": {
-          "mintgroen-50": {
-            "$type": "color",
-            "$value": "#F4FBF9"
-          },
-          "mintgroen-100": {
-            "$type": "color",
-            "$value": "#EAF8F4"
-          },
-          "mintgroen-200": {
-            "$type": "color",
-            "$value": "#D5F1E9"
-          },
-          "mintgroen-300": {
-            "$type": "color",
-            "$value": "#C1EBDE"
-          },
-          "mintgroen-400": {
-            "$type": "color",
-            "$value": "#ACE4D3"
-          },
-          "mintgroen-500": {
-            "$type": "color",
-            "$value": "#98DDC8"
-          },
-          "mintgroen-600": {
+          "basiskleur": {
             "$type": "color",
             "$value": "#76D2B6"
           },
-          "mintgroen-700": {
+          "tint-1": {
             "$type": "color",
-            "$value": "#64B39B"
+            "$value": "#EAF8F4"
           },
-          "mintgroen-800": {
+          "tint-2": {
             "$type": "color",
-            "$value": "#53937F"
+            "$value": "#D6F1E9"
           },
-          "mintgroen-900": {
+          "tint-3": {
             "$type": "color",
-            "$value": "#417464"
+            "$value": "#C1EBDE"
+          },
+          "tint-4": {
+            "$type": "color",
+            "$value": "#ADE4D3"
+          },
+          "tint-5": {
+            "$type": "color",
+            "$value": "#98DDC8"
+          },
+          "schaduwtint-1": {
+            "$type": "color",
+            "$value": "#203A3B"
+          },
+          "schaduwtint-2": {
+            "$type": "color",
+            "$value": "#315854"
+          },
+          "schaduwtint-3": {
+            "$type": "color",
+            "$value": "#42776C"
+          },
+          "schaduwtint-4": {
+            "$type": "color",
+            "$value": "#539585"
+          },
+          "schaduwtint-5": {
+            "$type": "color",
+            "$value": "#65B49D"
           }
         }
       },
@@ -1115,19 +1187,19 @@
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.600}"
+            "$value": "{rhc.color.cool-gray.700}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.700}"
+            "$value": "{rhc.color.cool-gray.800}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.800}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.500}"
+            "$value": "{rhc.color.cool-gray.600}"
           },
           "color-document": {
             "$type": "color",
@@ -1145,15 +1217,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-2}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-3}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -1177,7 +1249,7 @@
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
@@ -1185,127 +1257,127 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-1}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "accent-2": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-document}"
+            "$value": "{rhc.color.wit}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-default}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-active}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-4}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-subtle}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-document}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "accent-3": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-document}"
+            "$value": "{rhc.color.wit}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-default}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-active}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-4}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-subtle}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-document}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "action-1": {
@@ -1319,15 +1391,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-2}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-3}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -1351,7 +1423,7 @@
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
@@ -1359,69 +1431,69 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-1}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "action-2": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-document}"
+            "$value": "{rhc.color.wit}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-default}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-active}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-4}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-subtle}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-document}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "disabled": {
@@ -1493,15 +1565,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-2}"
+            "$value": "{rhc.color.hemelblauw.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-3}"
+            "$value": "{rhc.color.hemelblauw.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-4}"
+            "$value": "{rhc.color.hemelblauw.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -1509,7 +1581,7 @@
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
           },
           "border-hover": {
             "$type": "color",
@@ -1521,15 +1593,15 @@
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-2}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
@@ -1537,7 +1609,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-1}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "negative": {
@@ -1551,15 +1623,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-2}"
+            "$value": "{rhc.color.rood.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-3}"
+            "$value": "{rhc.color.rood.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-4}"
+            "$value": "{rhc.color.rood.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -1579,15 +1651,15 @@
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-4}"
+            "$value": "{rhc.color.rood.schaduwtint-5}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-3}"
+            "$value": "{rhc.color.rood.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-2}"
+            "$value": "{rhc.color.rood.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
@@ -1595,7 +1667,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-1}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "positive": {
@@ -1609,15 +1681,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-2}"
+            "$value": "{rhc.color.groen.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-3}"
+            "$value": "{rhc.color.groen.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-4}"
+            "$value": "{rhc.color.groen.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -1637,15 +1709,15 @@
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-4}"
+            "$value": "{rhc.color.groen.schaduwtint-5}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-3}"
+            "$value": "{rhc.color.groen.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-2}"
+            "$value": "{rhc.color.groen.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
@@ -1653,7 +1725,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-1}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "warning": {
@@ -1667,23 +1739,23 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.donkergeel.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-3}"
+            "$value": "{rhc.color.donkergeel.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.basiskleur}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-hover": {
             "$type": "color",
@@ -1691,11 +1763,11 @@
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
           },
           "color-hover": {
             "$type": "color",
@@ -1703,7 +1775,7 @@
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-subtle": {
             "$type": "color",
@@ -1711,7 +1783,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "highlight": {
@@ -1725,23 +1797,23 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.donkergeel.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-3}"
+            "$value": "{rhc.color.donkergeel.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.basiskleur}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-hover": {
             "$type": "color",
@@ -1749,11 +1821,11 @@
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
           },
           "color-hover": {
             "$type": "color",
@@ -1761,7 +1833,7 @@
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-subtle": {
             "$type": "color",
@@ -1769,7 +1841,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "selected": {
@@ -1841,19 +1913,19 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.600}"
+            "$value": "{rhc.color.cool-gray.700}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.700}"
+            "$value": "{rhc.color.cool-gray.800}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.800}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.700}"
+            "$value": "{rhc.color.cool-gray.500}"
           },
           "border-default": {
             "$type": "color",
@@ -1891,11 +1963,11 @@
         "accent-1-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-1}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
@@ -1911,15 +1983,15 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+            "$value": "{rhc.color.lintblauw.tint-5}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-1}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-1}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "border-active": {
             "$type": "color",
@@ -1949,127 +2021,11 @@
         "accent-2-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-document}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-subtle}"
-          },
-          "bg-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-default}"
-          },
-          "bg-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-hover}"
-          },
-          "bg-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-active}"
-          },
-          "border-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-subtle}"
-          },
-          "border-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-default}"
-          },
-          "border-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-hover}"
-          },
-          "border-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-active}"
-          },
-          "color-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-default}"
-          },
-          "color-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-hover}"
-          },
-          "color-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-active}"
-          },
-          "color-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-subtle}"
-          },
-          "color-document": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-document}"
-          }
-        },
-        "accent-3-inverse": {
-          "bg-document": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-document}"
-          },
-          "bg-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-subtle}"
-          },
-          "bg-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-default}"
-          },
-          "bg-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-hover}"
-          },
-          "bg-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-active}"
-          },
-          "border-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-subtle}"
-          },
-          "border-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-default}"
-          },
-          "border-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-hover}"
-          },
-          "border-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-active}"
-          },
-          "color-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-default}"
-          },
-          "color-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-hover}"
-          },
-          "color-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-active}"
-          },
-          "color-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-subtle}"
-          },
-          "color-document": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-document}"
-          }
-        },
-        "action-1-inverse": {
-          "bg-document": {
-            "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
-          },
-          "bg-subtle": {
-            "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-1}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
@@ -2085,15 +2041,131 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+            "$value": "{rhc.color.lintblauw.tint-5}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-1}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-hover": {
             "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "border-active": {
+            "$type": "color",
             "$value": "{rhc.color.lintblauw.tint-1}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          }
+        },
+        "accent-3-inverse": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-5}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-3}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-1}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          }
+        },
+        "action-1-inverse": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-5}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-3}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "border-active": {
             "$type": "color",
@@ -2123,59 +2195,59 @@
         "action-2-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-document}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-5}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-default}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-active}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-default}"
+            "$value": "{rhc.color.wit}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-hover}"
+            "$value": "{rhc.color.wit}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-active}"
+            "$value": "{rhc.color.wit}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-document}"
+            "$value": "{rhc.color.wit}"
           }
         },
         "disabled-inverse": {
@@ -2239,11 +2311,11 @@
         "info-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-2}"
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-1}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
@@ -2259,7 +2331,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
+            "$value": "{rhc.color.hemelblauw.tint-5}"
           },
           "border-default": {
             "$type": "color",
@@ -2267,11 +2339,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
@@ -2287,7 +2359,7 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-2}"
+            "$value": "{rhc.color.wit}"
           },
           "color-document": {
             "$type": "color",
@@ -2297,11 +2369,11 @@
         "negative-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-2}"
+            "$value": "{rhc.color.rood.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-1}"
+            "$value": "{rhc.color.rood.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
@@ -2317,7 +2389,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-3}"
+            "$value": "{rhc.color.rood.tint-5}"
           },
           "border-default": {
             "$type": "color",
@@ -2325,11 +2397,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
@@ -2345,7 +2417,7 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-2}"
+            "$value": "{rhc.color.wit}"
           },
           "color-document": {
             "$type": "color",
@@ -2355,11 +2427,11 @@
         "positive-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-2}"
+            "$value": "{rhc.color.groen.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-1}"
+            "$value": "{rhc.color.groen.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
@@ -2375,7 +2447,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-3}"
+            "$value": "{rhc.color.groen.tint-5}"
           },
           "border-default": {
             "$type": "color",
@@ -2383,11 +2455,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
@@ -2403,7 +2475,7 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-2}"
+            "$value": "{rhc.color.wit}"
           },
           "color-document": {
             "$type": "color",
@@ -2413,11 +2485,11 @@
         "warning-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
@@ -2425,19 +2497,19 @@
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
           },
           "border-hover": {
             "$type": "color",
@@ -2445,7 +2517,7 @@
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-default": {
             "$type": "color",
@@ -2457,25 +2529,25 @@
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "highlight-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
@@ -2483,19 +2555,19 @@
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
           },
           "border-hover": {
             "$type": "color",
@@ -2503,7 +2575,7 @@
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-default": {
             "$type": "color",
@@ -2515,15 +2587,15 @@
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "selected-inverse": {
@@ -5806,7 +5878,7 @@
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.900}"
+            "$value": "{rhc.color.cool-gray.800}"
           },
           "bg-default": {
             "$type": "color",
@@ -5838,19 +5910,19 @@
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.300}"
+            "$value": "{rhc.color.cool-gray.200}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.200}"
+            "$value": "{rhc.color.cool-gray.100}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.100}"
+            "$value": "{rhc.color.cool-gray.050}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.400}"
+            "$value": "{rhc.color.cool-gray.300}"
           },
           "color-document": {
             "$type": "color",
@@ -5880,7 +5952,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-default": {
             "$type": "color",
@@ -5888,11 +5960,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-default": {
             "$type": "color",
@@ -5900,135 +5972,135 @@
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-3}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-2}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-1}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "accent-2": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-document}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-default}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-subtle}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-default}"
+            "$value": "{rhc.color.lintblauw.tint-4}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-hover}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-active}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-default}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-active}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-document}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "accent-3": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-document}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-default}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.bg-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-subtle}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-default}"
+            "$value": "{rhc.color.lintblauw.tint-4}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-hover}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.border-active}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-default}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-active}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1.color-document}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "action-1": {
@@ -6054,7 +6126,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-default": {
             "$type": "color",
@@ -6062,11 +6134,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-default": {
             "$type": "color",
@@ -6074,77 +6146,77 @@
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-3}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-2}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-4}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-1}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "action-2": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-document}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-2}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-default}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1.bg-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-subtle}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-default}"
+            "$value": "{rhc.color.lintblauw.tint-4}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-hover}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1.border-active}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-default}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-active}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1.color-document}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "disabled": {
@@ -6216,15 +6288,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-2}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -6236,11 +6308,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-5}"
+            "$value": "{rhc.color.hemelblauw.tint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-4}"
+            "$value": "{rhc.color.hemelblauw.tint-3}"
           },
           "color-default": {
             "$type": "color",
@@ -6260,7 +6332,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-1}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "negative": {
@@ -6274,15 +6346,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-2}"
+            "$value": "{rhc.color.rood.schaduwtint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-3}"
+            "$value": "{rhc.color.rood.schaduwtint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-4}"
+            "$value": "{rhc.color.rood.schaduwtint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -6294,11 +6366,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-5}"
+            "$value": "{rhc.color.rood.tint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-4}"
+            "$value": "{rhc.color.rood.tint-3}"
           },
           "color-default": {
             "$type": "color",
@@ -6318,7 +6390,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-1}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "positive": {
@@ -6332,15 +6404,15 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-2}"
+            "$value": "{rhc.color.groen.schaduwtint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-3}"
+            "$value": "{rhc.color.groen.schaduwtint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-4}"
+            "$value": "{rhc.color.groen.schaduwtint-3}"
           },
           "border-subtle": {
             "$type": "color",
@@ -6352,11 +6424,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-5}"
+            "$value": "{rhc.color.groen.tint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-4}"
+            "$value": "{rhc.color.groen.tint-3}"
           },
           "color-default": {
             "$type": "color",
@@ -6376,7 +6448,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-1}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "warning": {
@@ -6410,11 +6482,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-5}"
+            "$value": "{rhc.color.donkergeel.tint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.tint-3}"
           },
           "color-default": {
             "$type": "color",
@@ -6434,7 +6506,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-1}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "highlight": {
@@ -6468,11 +6540,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-5}"
+            "$value": "{rhc.color.donkergeel.tint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.tint-3}"
           },
           "color-default": {
             "$type": "color",
@@ -6492,7 +6564,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-1}"
+            "$value": "{rhc.color.cool-gray.050}"
           }
         },
         "selected": {
@@ -6556,69 +6628,69 @@
         "default-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.100}"
+            "$value": "{rhc.color.cool-gray.700}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.050}"
+            "$value": "{rhc.color.cool-gray.800}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.300}"
+            "$value": "{rhc.color.cool-gray.500}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.200}"
+            "$value": "{rhc.color.cool-gray.600}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.100}"
+            "$value": "{rhc.color.cool-gray.700}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.200}"
+            "$value": "{rhc.color.cool-gray.400}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.600}"
+            "$value": "{rhc.color.cool-gray.200}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.700}"
+            "$value": "{rhc.color.cool-gray.100}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.800}"
+            "$value": "{rhc.color.cool-gray.050}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.900}"
+            "$value": "{rhc.color.wit}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.900}"
+            "$value": "{rhc.color.wit}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.900}"
+            "$value": "{rhc.color.wit}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.600}"
+            "$value": "{rhc.color.cool-gray.300}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.cool-gray.900}"
+            "$value": "{rhc.color.wit}"
           }
         },
         "accent-1-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-default": {
             "$type": "color",
@@ -6634,7 +6706,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-default": {
             "$type": "color",
@@ -6642,11 +6714,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.basiskleur}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.basiskleur}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "color-default": {
             "$type": "color",
@@ -6654,145 +6726,29 @@
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.basiskleur}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-2}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "accent-2-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-document}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-subtle}"
-          },
-          "bg-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-default}"
-          },
-          "bg-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-hover}"
-          },
-          "bg-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-active}"
-          },
-          "border-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-subtle}"
-          },
-          "border-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-default}"
-          },
-          "border-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-hover}"
-          },
-          "border-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-active}"
-          },
-          "color-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-default}"
-          },
-          "color-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-hover}"
-          },
-          "color-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-active}"
-          },
-          "color-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-subtle}"
-          },
-          "color-document": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-document}"
-          }
-        },
-        "accent-3-inverse": {
-          "bg-document": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-document}"
-          },
-          "bg-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-subtle}"
-          },
-          "bg-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-default}"
-          },
-          "bg-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-hover}"
-          },
-          "bg-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.bg-active}"
-          },
-          "border-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-subtle}"
-          },
-          "border-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-default}"
-          },
-          "border-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-hover}"
-          },
-          "border-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.border-active}"
-          },
-          "color-default": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-default}"
-          },
-          "color-hover": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-hover}"
-          },
-          "color-active": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-active}"
-          },
-          "color-subtle": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-subtle}"
-          },
-          "color-document": {
-            "$type": "color",
-            "$value": "{basis.color.accent-1-inverse.color-document}"
-          }
-        },
-        "action-1-inverse": {
-          "bg-document": {
-            "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
-          },
-          "bg-subtle": {
-            "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-default": {
             "$type": "color",
@@ -6808,7 +6764,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-5}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-default": {
             "$type": "color",
@@ -6816,11 +6772,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.basiskleur}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.basiskleur}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "color-default": {
             "$type": "color",
@@ -6828,77 +6784,193 @@
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.basiskleur}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.tint-2}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
+          }
+        },
+        "accent-3-inverse": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-1}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-1}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-3}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-3}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.cool-gray.900}"
+          }
+        },
+        "action-1-inverse": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-1}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-1}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-2}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-3}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.tint-3}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.basiskleur}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "action-2-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-document}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-default}"
+            "$value": "{rhc.color.lintblauw.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-hover}"
+            "$value": "{rhc.color.lintblauw.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-active}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-subtle}"
+            "$value": "{rhc.color.lintblauw.tint-3}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.border-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-default}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-hover}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-active}"
+            "$value": "{rhc.color.lintblauw.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-subtle}"
+            "$value": "{rhc.color.lintblauw.basiskleur}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{basis.color.action-1-inverse.color-document}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "disabled-inverse": {
@@ -6912,7 +6984,7 @@
           },
           "bg-default": {
             "$type": "color",
-            "$value": "{basis.color.default-inverse.bg-default}"
+            "$value": "{rhc.color.cool-gray.600}"
           },
           "bg-hover": {
             "$type": "color",
@@ -6962,11 +7034,11 @@
         "info-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-2}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-1}"
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
           },
           "bg-default": {
             "$type": "color",
@@ -6982,7 +7054,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
+            "$value": "{rhc.color.hemelblauw.tint-5}"
           },
           "border-default": {
             "$type": "color",
@@ -6990,11 +7062,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
@@ -7010,7 +7082,7 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.tint-2}"
+            "$value": "{rhc.color.hemelblauw.tint-1}"
           },
           "color-document": {
             "$type": "color",
@@ -7020,11 +7092,11 @@
         "negative-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-2}"
+            "$value": "{rhc.color.rood.schaduwtint-5}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-1}"
+            "$value": "{rhc.color.rood.schaduwtint-4}"
           },
           "bg-default": {
             "$type": "color",
@@ -7040,7 +7112,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.rood.schaduwtint-3}"
+            "$value": "{rhc.color.rood.tint-5}"
           },
           "border-default": {
             "$type": "color",
@@ -7048,11 +7120,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
@@ -7068,7 +7140,7 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.rood.tint-2}"
+            "$value": "{rhc.color.rood.tint-1}"
           },
           "color-document": {
             "$type": "color",
@@ -7078,11 +7150,11 @@
         "positive-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-2}"
+            "$value": "{rhc.color.groen.schaduwtint-5}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-1}"
+            "$value": "{rhc.color.groen.schaduwtint-4}"
           },
           "bg-default": {
             "$type": "color",
@@ -7098,7 +7170,7 @@
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.groen.schaduwtint-3}"
+            "$value": "{rhc.color.groen.tint-5}"
           },
           "border-default": {
             "$type": "color",
@@ -7106,11 +7178,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-1}"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
@@ -7126,7 +7198,7 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.groen.tint-2}"
+            "$value": "{rhc.color.groen.tint-1}"
           },
           "color-document": {
             "$type": "color",
@@ -7136,11 +7208,11 @@
         "warning-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "bg-default": {
             "$type": "color",
@@ -7148,15 +7220,15 @@
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-default": {
             "$type": "color",
@@ -7164,11 +7236,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-default": {
             "$type": "color",
@@ -7184,21 +7256,21 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "highlight-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "bg-default": {
             "$type": "color",
@@ -7206,15 +7278,15 @@
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-4}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-5}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-3}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-4}"
           },
           "border-default": {
             "$type": "color",
@@ -7222,11 +7294,11 @@
           },
           "border-hover": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.schaduwtint-2}"
+            "$value": "{rhc.color.donkergeel.schaduwtint-1}"
           },
           "color-default": {
             "$type": "color",
@@ -7242,11 +7314,11 @@
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.tint-2}"
+            "$value": "{rhc.color.cool-gray.900}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "{rhc.color.wit}"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
         "selected-inverse": {
@@ -7566,120 +7638,236 @@
   "presets/theme/groen": {
     "basis": {
       "color": {
-        "accent-1": {
+        "accent-2": {
           "bg-document": {
             "$type": "color",
-            "$value": "#FAFDFB"
+            "$value": "{rhc.color.wit}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "#EFF9F3"
+            "$value": "{rhc.color.groen.tint-1}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "#E4F5EA"
+            "$value": "{rhc.color.groen.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "#D9F1E2"
+            "$value": "{rhc.color.groen.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "#CEEDD9"
+            "$value": "{rhc.color.groen.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "#8AD3A6"
+            "$value": "{rhc.color.groen.tint-4}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "#009B3A"
+            "$value": "{rhc.color.groen.basiskleur}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "#009036"
+            "$value": "{rhc.color.groen.schaduwtint-5}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "#008432"
+            "$value": "{rhc.color.groen.schaduwtint-4}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "#006827"
+            "$value": "{rhc.color.groen.schaduwtint-5}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "#005821"
+            "$value": "{rhc.color.groen.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "#00481B"
+            "$value": "{rhc.color.groen.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "#00732B"
+            "$value": "{rhc.color.groen.schaduwtint-5}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "#00210C"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
-        "accent-1-inverse": {
+        "accent-2-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "#002B10"
+            "$value": "{rhc.color.groen.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "#00210C"
+            "$value": "{rhc.color.groen.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "#006827"
+            "$value": "{rhc.color.groen.basiskleur}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "#005821"
+            "$value": "{rhc.color.groen.schaduwtint-4}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "#00481B"
+            "$value": "{rhc.color.groen.schaduwtint-2}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "#00531F"
+            "$value": "{rhc.color.groen.tint-5}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "#96D8AE"
+            "$value": "{rhc.color.groen.tint-1}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "#ACE0C0"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "#C3E9D1"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "#8AD3A6"
+            "$value": "{rhc.color.wit}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
+          }
+        },
+        "action-1": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.tint-1}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.tint-1}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.tint-2}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.tint-3}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.tint-4}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.basiskleur}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-5}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-4}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-5}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-4}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-3}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-5}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.cool-gray.900}"
+          }
+        },
+        "action-1-inverse": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.basiskleur}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-5}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.basiskleur}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-4}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.schaduwtint-2}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.tint-5}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.groen.tint-1}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
           }
         }
       }
@@ -7688,120 +7876,358 @@
   "presets/theme/robijn-rood": {
     "basis": {
       "color": {
-        "accent-1": {
+        "accent-2": {
           "bg-document": {
             "$type": "color",
-            "$value": "#FFFBFB"
+            "$value": "{rhc.color.wit}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "#FEF4F4"
+            "$value": "{rhc.color.robijnrood.tint-1}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "#FEEDED"
+            "$value": "{rhc.color.robijnrood.tint-1}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "#FDE6E6"
+            "$value": "{rhc.color.robijnrood.tint-2}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "#FDDEDE"
+            "$value": "{rhc.color.robijnrood.tint-3}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "#F9B1B1"
+            "$value": "{rhc.color.robijnrood.tint-4}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "#F14848"
+            "$value": "{rhc.color.robijnrood.basiskleur}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "#EF2929"
+            "$value": "{rhc.color.robijnrood.schaduwtint-5}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "#E60000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-4}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "#B70000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-5}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "#9C0000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-4}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "#930000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-3}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "#CA0000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-5}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "#410000"
+            "$value": "{rhc.color.cool-gray.900}"
           }
         },
-        "accent-1-inverse": {
+        "accent-2-inverse": {
           "bg-document": {
             "$type": "color",
-            "$value": "#510000"
+            "$value": "{rhc.color.robijnrood.basiskleur}"
           },
           "bg-subtle": {
             "$type": "color",
-            "$value": "#410000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-5}"
           },
           "bg-default": {
             "$type": "color",
-            "$value": "#B70000"
+            "$value": "{rhc.color.robijnrood.basiskleur}"
           },
           "bg-hover": {
             "$type": "color",
-            "$value": "#9C0000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-4}"
           },
           "bg-active": {
             "$type": "color",
-            "$value": "#820000"
+            "$value": "{rhc.color.robijnrood.schaduwtint-2}"
           },
           "border-subtle": {
             "$type": "color",
-            "$value": "#930000"
+            "$value": "{rhc.color.robijnrood.tint-5}"
           },
           "border-default": {
             "$type": "color",
-            "$value": "#FAB9B9"
+            "$value": "{rhc.color.robijnrood.tint-1}"
           },
           "border-hover": {
             "$type": "color",
-            "$value": "#FBC8C8"
+            "$value": "{rhc.color.wit}"
           },
           "border-active": {
             "$type": "color",
-            "$value": "#FCD7D7"
+            "$value": "{rhc.color.wit}"
           },
           "color-default": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
           },
           "color-hover": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
           },
           "color-active": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
           },
           "color-subtle": {
             "$type": "color",
-            "$value": "#F9B1B1"
+            "$value": "{rhc.color.wit}"
           },
           "color-document": {
             "$type": "color",
-            "$value": "#FFFFFF"
+            "$value": "{rhc.color.wit}"
+          }
+        }
+      }
+    }
+  },
+  "presets/theme/hemelblauw": {
+    "basis": {
+      "color": {
+        "accent-2": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-1}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-1}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-2}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-3}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-4}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.cool-gray.900}"
+          }
+        },
+        "accent-2-inverse": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-2}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-5}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-1}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          }
+        },
+        "action-1": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-1}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-1}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-2}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-3}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-4}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-3}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.cool-gray.900}"
+          }
+        },
+        "action-1-inverse": {
+          "bg-document": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
+          },
+          "bg-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-5}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.basiskleur}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-4}"
+          },
+          "bg-active": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.schaduwtint-2}"
+          },
+          "border-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-5}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{rhc.color.hemelblauw.tint-1}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-default": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-hover": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-active": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-subtle": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
+          },
+          "color-document": {
+            "$type": "color",
+            "$value": "{rhc.color.wit}"
           }
         }
       }
@@ -7822,7 +8248,8 @@
       "presets/color-scheme/dark/common",
       "presets/color-scheme/dark/components/progress-list/todo",
       "presets/theme/groen",
-      "presets/theme/robijn-rood"
+      "presets/theme/robijn-rood",
+      "presets/theme/hemelblauw"
     ]
   }
 }
