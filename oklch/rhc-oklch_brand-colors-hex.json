@@ -1,0 +1,754 @@
+{
+  "rhc": {
+    "color": {
+      "wit": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "cool-gray": {
+        "50": {
+          "$type": "color",
+          "$value": "#F8FAFC"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#F1F5F9"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#E2E8F0"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#CBD5E1"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#94A3B8"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#64748B"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#475569"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#334155"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#1E293B"
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#0F172A"
+        }
+      },
+      "lintblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "#F6F9FE"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#EFF4FB"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#DFE8F4"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#C7D6E8"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#9AB1CD"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#154273",
+          "$description": "Basiskleur Rijkshuisstijl (#154273)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#103A67"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#0A3059"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#05274B"
+        }
+      },
+      "hemelblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "#F5FAFF"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#ECF5FF"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#D5EAFF"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#B5D8FA"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#7AB4E9"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#007BC7",
+          "$description": "Basiskleur Rijkshuisstijl (#007BC7)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#005F9C"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#004472"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#002846"
+        }
+      },
+      "donkerblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "#F4FAFF"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#EBF5FD"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#D8EAF8"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#BDD8ED"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#88B4D5"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#01689B",
+          "$description": "Basiskleur Rijkshuisstijl (#01689B)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#00547E"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#003F60"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#002840"
+        }
+      },
+      "lichtblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "#F2FAFF"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#E6F7FF"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#D1ECFB"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#AEDAF1"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#8FCAE7",
+          "$description": "Basiskleur Rijkshuisstijl (#8FCAE7)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#4B7487"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#385B6B"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#264250"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#132933"
+        }
+      },
+      "paars": {
+        "50": {
+          "$type": "color",
+          "$value": "#FBF8FE"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#F7F3FB"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#ECE5F4"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#DCCFE8"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#BBA7CD"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#42145F",
+          "$description": "Basiskleur Rijkshuisstijl (#42145F)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#3A0F55"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#310A49"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#27043C"
+        }
+      },
+      "violet": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFF7FA"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FFF0F5"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#FFDFEA"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#FCC6D8"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#EA97B6"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#A90061",
+          "$description": "Basiskleur Rijkshuisstijl (#A90061)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#8D0050"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#70003F"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#52002C"
+        }
+      },
+      "robijnrood": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFF8F9"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FFF1F3"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#FFE0E6"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#FFC6D1"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#F890A9"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#CA005D",
+          "$description": "Basiskleur Rijkshuisstijl (#CA005D)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#A30049"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#7C0037"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#530022"
+        }
+      },
+      "roze": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFF7FC"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FFF0F9"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#FFDEF1"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#FFC2E7"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#F092CD",
+          "$description": "Basiskleur Rijkshuisstijl (#F092CD)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#9C5783"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#7D4368"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#5E2F4E"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#3E1A31"
+        }
+      },
+      "rood": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFF8F6"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FFF2EF"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#FFE1DC"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#FFC7BE"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#FB9383"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#D52B1E",
+          "$description": "Basiskleur Rijkshuisstijl (#D52B1E)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#AC170D"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#850200"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#560000"
+        }
+      },
+      "oranje": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFF8F5"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FFF2EA"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#FFE3D1"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#FFC9A9"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#E17000",
+          "$description": "Basiskleur Rijkshuisstijl (#E17000)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#AF5500"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#8A4200"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#672F00"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#411C00"
+        }
+      },
+      "donkergeel": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFF8EE"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FFF2DF"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#FFE4BB"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#FFCD79"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#FFB612",
+          "$description": "Basiskleur Rijkshuisstijl (#FFB612)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#926600"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#734F00"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#553A00"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#352300"
+        }
+      },
+      "geel": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFFDEA"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FFFBD7"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#FFF5AC"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#FCEA70"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#F9E11E",
+          "$description": "Basiskleur Rijkshuisstijl (#F9E11E)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#7C6F00"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#615600"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#484000"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#2C2600"
+        }
+      },
+      "donkerbruin": {
+        "50": {
+          "$type": "color",
+          "$value": "#FDF8F7"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#FAF3F1"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#F2E5E2"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#E5D0CB"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#C8A8A0"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#673327",
+          "$description": "Basiskleur Rijkshuisstijl (#673327)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#5B2C21"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#4F241A"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#411B13"
+        }
+      },
+      "bruin": {
+        "50": {
+          "$type": "color",
+          "$value": "#FCF9F2"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#F9F3E8"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#F0E7D3"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#E2D3B2"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#C4AD78"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#94710A",
+          "$description": "Basiskleur Rijkshuisstijl (#94710A)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#745700"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#543F00"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#332400"
+        }
+      },
+      "donkergroen": {
+        "50": {
+          "$type": "color",
+          "$value": "#F7FAF7"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#EFF6F0"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#E0EBE2"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#C7D8CB"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#9AB6A1"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#275937",
+          "$description": "Basiskleur Rijkshuisstijl (#275937)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#1E4B2C"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#143C22"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#0A2C17"
+        }
+      },
+      "groen": {
+        "50": {
+          "$type": "color",
+          "$value": "#F4FBF2"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#EBF8E7"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#D8EED1"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#BDDDB2"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#8ABD78"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#39870C",
+          "$description": "Basiskleur Rijkshuisstijl (#39870C)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#286900"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#1B4B00"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#0C2D00"
+        }
+      },
+      "mosgroen": {
+        "50": {
+          "$type": "color",
+          "$value": "#F9FAF2"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#F4F6E8"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#E7EAD1"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#D4D8B2"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#AFB477"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#777B00",
+          "$description": "Basiskleur Rijkshuisstijl (#777B00)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#5C5F00"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#424500"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#272900"
+        }
+      },
+      "mintgroen": {
+        "50": {
+          "$type": "color",
+          "$value": "#EEFDF7"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#E2F9F1"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#C7F1E2"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#9FE1CB"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#76D2B6",
+          "$description": "Basiskleur Rijkshuisstijl (#76D2B6)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#397A67"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#286050"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#17473A"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#072C22"
+        }
+      }
+    }
+  }
+}

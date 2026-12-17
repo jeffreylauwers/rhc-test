@@ -1,0 +1,1518 @@
+{
+  "basis": {
+    "color": {
+      "transparent": {
+        "$type": "color",
+        "$value": "transparent"
+      },
+      "default": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-600}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-400}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-300}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-200}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-200}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-100}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "accent-1": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-400}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-50}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "accent-2": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-400}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-50}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "accent-3": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-400}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-50}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "action-1": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-400}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-50}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "action-2": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-400}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-50}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "disabled": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.bg-default}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.bg-default}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{basis.color.default.bg-default}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.bg-default}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.bg-default}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.default.border-subtle}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.border-subtle}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.border-subtle}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.border-subtle}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.color-subtle}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.color-subtle}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.color-subtle}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.default.color-subtle}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{basis.color.disabled.color-subtle}"
+        }
+      },
+      "info": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-900}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-800}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-700}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-600}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-500}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-400}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-300}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-300}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-200}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-100}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "negative": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-900}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-800}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-700}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-600}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-500}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-400}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-300}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-300}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-200}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-100}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "positive": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-900}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-900}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-800}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-700}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-600}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-500}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-400}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-300}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-300}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-200}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-100}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "warning": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-900}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-500}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-400}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-300}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-400}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-300}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-200}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-500}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "highlight": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-800}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-600}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-900}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-500}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-400}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-300}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-400}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-300}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-200}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-500}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        }
+      },
+      "selected": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.bg-document}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.bg-subtle}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.bg-default}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.bg-hover}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.bg-active}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.border-subtle}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.border-default}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.border-hover}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.border-active}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.color-default}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.color-hover}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.color-active}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.color-subtle}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1.color-document}"
+        }
+      },
+      "default-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-700}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-500}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-600}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-700}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-400}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-200}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-100}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-50}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-300}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        }
+      },
+      "accent-1-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        }
+      },
+      "accent-2-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        }
+      },
+      "accent-3-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        }
+      },
+      "action-1-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        }
+      },
+      "action-2-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-100}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-200}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-300}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-800}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-900}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.lintblauw.lintblauw-600}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        }
+      },
+      "disabled-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.bg-default}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.bg-default}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-600}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.bg-default}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.bg-default}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.default-inverse.border-subtle}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.border-subtle}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.border-subtle}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.border-subtle}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.color-subtle}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.color-subtle}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.color-subtle}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.default-inverse.color-subtle}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{basis.color.disabled-inverse.color-subtle}"
+        }
+      },
+      "info-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-700}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-600}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-800}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-100}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.hemelblauw.hemelblauw-100}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        }
+      },
+      "negative-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-700}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-600}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-800}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-100}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.rood.rood-100}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        }
+      },
+      "positive-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-700}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-600}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-800}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-900}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-500}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-100}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.groen.groen-100}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.white}"
+        }
+      },
+      "warning-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-700}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-600}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-800}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-800}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        }
+      },
+      "highlight-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-700}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-800}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-600}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-700}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-800}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.donkergeel.donkergeel-800}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{rhc.color.neutrals.neutral-900}"
+        }
+      },
+      "selected-inverse": {
+        "bg-document": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.bg-document}"
+        },
+        "bg-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.bg-subtle}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.bg-default}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.bg-hover}"
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.bg-active}"
+        },
+        "border-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.border-subtle}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.border-default}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.border-hover}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.border-active}"
+        },
+        "color-default": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.color-default}"
+        },
+        "color-hover": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.color-hover}"
+        },
+        "color-active": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.color-active}"
+        },
+        "color-subtle": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.color-subtle}"
+        },
+        "color-document": {
+          "$type": "color",
+          "$value": "{basis.color.accent-1-inverse.color-document}"
+        }
+      }
+    }
+  }
+}

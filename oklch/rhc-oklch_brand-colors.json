@@ -1,0 +1,754 @@
+{
+  "rhc": {
+    "color": {
+      "wit": {
+        "$type": "color",
+        "$value": "oklch(1 0 0)"
+      },
+      "cool-gray": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9842 0.0034 247.86)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9683 0.0069 247.9)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9288 0.0126 255.51)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.869 0.0198 252.89)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7107 0.0351 256.79)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5544 0.0407 257.42)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4455 0.0374 257.28)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3717 0.0392 257.29)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2795 0.0368 260.03)"
+        },
+        "900": {
+          "$type": "color",
+          "$value": "oklch(0.2077 0.0398 265.75)"
+        }
+      },
+      "lintblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9822 0.0067 253.44)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9664 0.0108 253.44)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9287 0.0191 253.44)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8689 0.0301 253.44)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7528 0.0484 253.44)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.3762 0.0969 253.44)",
+          "$description": "Basiskleur Rijkshuisstijl (#154273)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.3443 0.0911 253.44)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3096 0.0846 253.44)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.27 0.0769 253.44)"
+        }
+      },
+      "hemelblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9822 0.0089 246.59)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9669 0.0166 246.59)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9288 0.0363 246.59)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8689 0.0601 246.59)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7516 0.0971 246.59)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5662 0.1475 246.59)",
+          "$description": "Basiskleur Rijkshuisstijl (#007BC7)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4715 0.123 246.59)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3774 0.0985 246.59)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2672 0.0701 246.59)"
+        }
+      },
+      "donkerblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9833 0.0088 240.39)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9663 0.0149 240.39)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9284 0.0262 240.39)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8689 0.0412 240.39)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7512 0.0666 240.39)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.4937 0.1135 240.39)",
+          "$description": "Basiskleur Rijkshuisstijl (#01689B)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4238 0.0979 240.39)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3509 0.0811 240.39)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2661 0.0618 240.39)"
+        }
+      },
+      "lichtblauw": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9814 0.011 230.01)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9652 0.0204 230.01)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9281 0.0351 230.01)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8657 0.0561 230.01)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.8088 0.0731 230.01)",
+          "$description": "Basiskleur Rijkshuisstijl (#8FCAE7)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5351 0.0548 230.01)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.45 0.0485 230.01)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3644 0.0418 230.01)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2659 0.0336 230.01)"
+        }
+      },
+      "paars": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9841 0.0075 308.6)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9686 0.0125 308.6)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9312 0.0225 308.6)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8734 0.0355 308.6)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7593 0.0575 308.6)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.3078 0.1269 308.6)",
+          "$description": "Basiskleur Rijkshuisstijl (#42145F)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.2832 0.1197 308.6)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.2531 0.1107 308.6)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2179 0.0997 308.6)"
+        }
+      },
+      "violet": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9841 0.0086 355.91)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9693 0.0167 355.91)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.934 0.0372 355.91)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8782 0.066 355.91)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7678 0.107 355.91)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.4791 0.1962 355.91)",
+          "$description": "Basiskleur Rijkshuisstijl (#A90061)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4204 0.1724 355.91)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3564 0.1462 355.91)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2845 0.117 355.91)"
+        }
+      },
+      "robijnrood": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9838 0.0082 5.2)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9688 0.016 5.2)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9348 0.0344 5.2)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8793 0.0671 5.2)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7693 0.129 5.2)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5394 0.2167 5.2)",
+          "$description": "Basiskleur Rijkshuisstijl (#CA005D)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4593 0.1847 5.2)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3779 0.152 5.2)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2829 0.1141 5.2)"
+        }
+      },
+      "roze": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9846 0.0097 342.44)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9703 0.0189 342.44)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9343 0.0432 342.44)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8803 0.0827 342.44)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7749 0.1339 342.44)",
+          "$description": "Basiskleur Rijkshuisstijl (#F092CD)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5514 0.1055 342.44)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4648 0.0936 342.44)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3781 0.081 342.44)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2781 0.0653 342.44)"
+        }
+      },
+      "rood": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9831 0.0083 29.54)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9696 0.015 29.54)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.934 0.0335 29.54)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8779 0.0651 29.54)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7684 0.1293 29.54)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5671 0.2067 29.54)",
+          "$description": "Basiskleur Rijkshuisstijl (#D52B1E)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4776 0.1833 29.54)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3891 0.1586 29.54)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2837 0.1161 29.54)"
+        }
+      },
+      "oranje": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9846 0.0087 52.91)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9681 0.0181 52.91)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9332 0.0389 52.91)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8767 0.0751 52.91)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.6656 0.1691 52.91)",
+          "$description": "Basiskleur Rijkshuisstijl (#E17000)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5504 0.14 52.91)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4645 0.1182 52.91)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3754 0.0957 52.91)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2745 0.0702 52.91)"
+        }
+      },
+      "donkergeel": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9829 0.015 79)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9673 0.0289 79)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9318 0.0614 79)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.874 0.117 79)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.8237 0.1685 79)",
+          "$description": "Basiskleur Rijkshuisstijl (#FFB612)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5408 0.1125 79)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4564 0.095 79)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3707 0.0772 79)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2702 0.0565 79)"
+        }
+      },
+      "geel": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9899 0.0252 101.29)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.981 0.0466 101.29)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9611 0.0917 101.29)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.929 0.1439 101.29)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.9018 0.1837 101.29)",
+          "$description": "Basiskleur Rijkshuisstijl (#F9E11E)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5356 0.1119 101.29)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4511 0.0944 101.29)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3665 0.0767 101.29)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2684 0.0565 101.29)"
+        }
+      },
+      "donkerbruin": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9838 0.0051 34.12)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.968 0.0085 34.12)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9308 0.0151 34.12)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8735 0.0238 34.12)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7573 0.0388 34.12)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.3863 0.0777 34.12)",
+          "$description": "Basiskleur Rijkshuisstijl (#673327)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.3529 0.0729 34.12)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3162 0.0675 34.12)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2765 0.0615 34.12)"
+        }
+      },
+      "bruin": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9837 0.0097 86.37)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9666 0.0166 86.37)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9299 0.029 86.37)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8696 0.0462 86.37)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7541 0.0744 86.37)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5679 0.1135 86.37)",
+          "$description": "Basiskleur Rijkshuisstijl (#94710A)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4731 0.0969 86.37)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3792 0.0778 86.37)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2707 0.0558 86.37)"
+        }
+      },
+      "donkergroen": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9829 0.0056 152.03)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9655 0.0095 152.03)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9279 0.0164 152.03)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.867 0.026 152.03)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7483 0.042 152.03)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.4194 0.0786 152.03)",
+          "$description": "Basiskleur Rijkshuisstijl (#275937)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.3703 0.072 152.03)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3214 0.0652 152.03)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2635 0.0568 152.03)"
+        }
+      },
+      "groen": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9812 0.0153 137.86)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9642 0.0249 137.86)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9246 0.0435 137.86)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8643 0.0675 137.86)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7441 0.1087 137.86)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5524 0.1653 137.86)",
+          "$description": "Basiskleur Rijkshuisstijl (#39870C)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4587 0.1415 137.86)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3664 0.1132 137.86)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2607 0.0809 137.86)"
+        }
+      },
+      "mosgroen": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.9835 0.0106 112.04)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9668 0.0179 112.04)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9271 0.0323 112.04)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8681 0.0503 112.04)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7499 0.0813 112.04)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5606 0.1241 112.04)",
+          "$description": "Basiskleur Rijkshuisstijl (#777B00)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4686 0.1039 112.04)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3737 0.083 112.04)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2682 0.0598 112.04)"
+        }
+      },
+      "mintgroen": {
+        "50": {
+          "$type": "color",
+          "$value": "oklch(0.98 0.0173 171.97)"
+        },
+        "100": {
+          "$type": "color",
+          "$value": "oklch(0.9643 0.0267 171.97)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "oklch(0.9231 0.0475 171.97)"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "oklch(0.8602 0.0743 171.97)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "oklch(0.7986 0.0978 171.97)",
+          "$description": "Basiskleur Rijkshuisstijl (#76D2B6)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "oklch(0.5295 0.0734 171.97)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "oklch(0.4448 0.0649 171.97)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "oklch(0.3597 0.056 171.97)"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "oklch(0.2623 0.0449 171.97)"
+        }
+      }
+    }
+  }
+}
