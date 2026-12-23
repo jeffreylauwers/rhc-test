@@ -4039,12 +4039,14 @@ Uitzonderingen:
 
 Rijksorganisaties mogen naast lintblauw eigen kleuren gebruiken. Daarom verwijzen `accent-1`, `accent-2`, `accent-3`, `action-1` en `action-2` (en hun inverse-varianten) elk rechtstreeks naar lintblauw, en niet naar elkaar. Standaard zien ze er dus hetzelfde uit, maar een organisatie kan ze los van elkaar instellen.
 
-- **`accent-2` en `accent-3`** zijn de plek voor eigen kleuren van de organisatie, bijvoorbeeld in vlakken of om iets uit te lichten. Voor `accent-2` is elke kleur uitgewerkt in `rhc-accent-2--duo.zip`.
-- **`action-1`** kleurt de knoppen en **`action-2`** de links. Een andere kleur op `accent-2` verandert die dus niet. Wil een organisatie ook gekleurde knoppen, dan is dat een aparte, bewuste keuze.
+- **`accent-2` en `accent-3`** zijn de plek voor eigen kleuren van de organisatie, bijvoorbeeld in vlakken of om iets uit te lichten. 
+- **`action-1`** kleurt de knoppen en **`action-2`** de links. Een andere kleur op `accent-2` verandert die dus niet automatisch. Wil een organisatie ook gekleurde knoppen, dan is dat een aparte, bewuste keuze.
+
+Voor elke basiskleur is een set beschikbaar in `rhc-duo_thema-colorsets.zip`.
 
 | Type organisatie | Kleurgebruik volgens de beschikbare documentatie | Invulling |
 |---|---|---|
-| Type 1: Wetgevend (ministeries en agentschappen) | Lintblauw, met een klein aandeel accentkleur | `accent-2` = accentkleur |
+| Type 1: Wetgevend (ministeries en agentschappen) | Lintblauw, met een klein aandeel accentkleur | `accent-3` = accentkleur |
 | Type 2: Uitvoerend (uitvoeringsorganisaties) | Lintblauw en een primaire kleur, met een klein aandeel accentkleur | `accent-2` = primaire kleur, `accent-3` = accentkleur |
 
 Een eigen kleur moet aan dezelfde contrasteisen voldoen, in light en dark mode.
