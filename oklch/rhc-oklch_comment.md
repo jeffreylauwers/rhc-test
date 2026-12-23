@@ -4017,7 +4017,7 @@ Voor elke basiskleur is een set beschikbaar in `rhc-oklch_thema-colorsets.zip`.
 
 | Type organisatie | Kleurgebruik volgens de beschikbare documentatie | Invulling |
 |---|---|---|
-| Type 1: Wetgevend (ministeries en agentschappen) | Lintblauw, met een klein aandeel accentkleur | `accent-2` = accentkleur |
+| Type 1: Wetgevend (ministeries en agentschappen) | Lintblauw, met een klein aandeel accentkleur | `accent-3` = accentkleur |
 | Type 2: Uitvoerend (uitvoeringsorganisaties) | Lintblauw en een primaire kleur, met een klein aandeel accentkleur | `accent-2` = primaire kleur, `accent-3` = accentkleur |
 
 Een eigen kleur moet aan dezelfde contrasteisen voldoen, in light en dark mode.
