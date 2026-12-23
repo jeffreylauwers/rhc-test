@@ -3839,7 +3839,7 @@ Op basis van de 'nieuwe' en 'DUO' kleuropties hebben we een nieuwe opzet voor de
 In deze rationale beschrijven we hoe de Brand-tokens (`rhc.color.*`) zijn toegewezen aan de Common-tokens (`basis.color.*`). Hierbij zijn wij uitgegaan van het volgende principe; bij een conflict in wensen krijgt voldoende kleurcontrast voorrang op de beschikbare documentatie.
 
 <details>
-<summary>Bekijk de rationale van voorstel 2: 'OKLCH' kleuropties'</summary>
+<summary>Bekijk de rationale van voorstel 3: 'OKLCH' kleuropties'</summary>
 
 ### De Brand-schaal
 
